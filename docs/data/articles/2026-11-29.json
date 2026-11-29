@@ -1,0 +1,216 @@
+[
+  {
+    "id": "19bc9f73f591e0b1",
+    "title_original": "Read moreTry Claude",
+    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-11-29T13:09:57.191469+00:00",
+    "fetched_at": "2026-11-29T13:09:57.191469+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Read moreTry Claude",
+    "summary_he": "Read moreTry Claude",
+    "details_he": ""
+  },
+  {
+    "id": "9bdb613f8f9efa3b",
+    "title_original": "Try Claude",
+    "url": "https://claude.ai/",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-11-29T13:09:57.191469+00:00",
+    "fetched_at": "2026-11-29T13:09:57.191469+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://claude.ai/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Try Claude",
+    "summary_he": "Try Claude",
+    "details_he": ""
+  },
+  {
+    "id": "e6d5e7fef57b6c2c",
+    "title_original": "Announcements",
+    "url": "https://www.anthropic.com/news/announcements",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-11-29T13:09:57.191469+00:00",
+    "fetched_at": "2026-11-29T13:09:57.191469+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/announcements"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Announcements",
+    "summary_he": "Announcements",
+    "details_he": ""
+  },
+  {
+    "id": "6a3eae7c18797328",
+    "title_original": "Model DetailsFableMythos",
+    "url": "https://www.anthropic.com/claude/fable",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-11-29T13:09:57.191469+00:00",
+    "fetched_at": "2026-11-29T13:09:57.191469+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/fable"
+      },
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/mythos"
+      }
+    ],
+    "duplicate_count": 2,
+    "title_he": "Model DetailsFableMythos",
+    "summary_he": "Model DetailsFableMythos",
+    "details_he": ""
+  },
+  {
+    "id": "1df71859e5c28fc8",
+    "title_original": "System CardView",
+    "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-11-29T13:09:57.191469+00:00",
+    "fetched_at": "2026-11-29T13:09:57.191469+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "System CardView",
+    "summary_he": "System CardView",
+    "details_he": ""
+  },
+  {
+    "id": "7e919c40cb1bd29f",
+    "title_original": "ARTEX is overrated. Worry anyway.",
+    "url": "https://pentera.io/blog/artex-ai-pentest-framework-security-risks/",
+    "description": "ARTEX may not introduce new attack techniques, but its automation, persistence, and supply chain risks make it a serious security concern.The postARTEX is overrated. Worry anyway.appeared first onPentera.",
+    "source_name": "Pentera Blog",
+    "source_url": "https://pentera.io/blog",
+    "category": "cyber",
+    "published": "2026-11-29T08:50:08+00:00",
+    "fetched_at": "2026-11-29T13:10:04.841852+00:00",
+    "sources": [
+      {
+        "name": "Pentera Blog",
+        "url": "https://pentera.io/blog/artex-ai-pentest-framework-security-risks/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "ARTEX is overrated. Worry anyway.",
+    "summary_he": "ARTEX may not introduce new attack techniques, but its automation, persistence, and supply chain risks make it a serious security concern.The postARTEX is overrated. Worry anyway.appeared first onPentera.",
+    "details_he": ""
+  },
+  {
+    "id": "2b42e6d071128426",
+    "title_original": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
+    "url": "https://isc.sans.edu/diary/rss/33544",
+    "description": "The \"SANS 2026 Holiday Hack Challengeâ„¢: The Pyramid on the Ice\" is now open and can be foundhere.",
+    "source_name": "SANS ISC",
+    "source_url": "https://isc.sans.edu",
+    "category": "cyber",
+    "published": "2026-11-29T09:24:12+00:00",
+    "fetched_at": "2026-11-29T13:09:59.671612+00:00",
+    "sources": [
+      {
+        "name": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33544"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
+    "summary_he": "The \"SANS 2026 Holiday Hack Challengeâ„¢: The Pyramid on the Ice\" is now open and can be foundhere.",
+    "details_he": ""
+  },
+  {
+    "id": "aa12b79885be82eb",
+    "title_original": "&#x26;#xa;YARA-X 1.24.0 &#x26; YARA-X 1.25.0 Release, (Sun, Nov 29th)",
+    "url": "https://isc.sans.edu/diary/rss/33542",
+    "description": "YARA-X&#x26;#39&#x26;#x3b;s 1.24.0release brings 8 improvements and 15 bugfixes.",
+    "source_name": "SANS ISC",
+    "source_url": "https://isc.sans.edu",
+    "category": "cyber",
+    "published": "2026-11-29T09:23:32+00:00",
+    "fetched_at": "2026-11-29T13:09:59.671612+00:00",
+    "sources": [
+      {
+        "name": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33542"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "&#x26;#xa;YARA-X 1.24.0 &#x26; YARA-X 1.25.0 Release, (Sun, Nov 29th)",
+    "summary_he": "YARA-X&#x26;#39&#x26;#x3b;s 1.24.0release brings 8 improvements and 15 bugfixes.",
+    "details_he": ""
+  },
+  {
+    "id": "8410bb3301b6e0be",
+    "title_original": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
+    "url": "https://isc.sans.edu/diary/rss/33540",
+    "description": "Wireshark release4.6.10fixes 39 vulnerabilities and 14 bugs.",
+    "source_name": "SANS ISC",
+    "source_url": "https://isc.sans.edu",
+    "category": "cyber",
+    "published": "2026-11-29T09:21:14+00:00",
+    "fetched_at": "2026-11-29T13:09:59.671612+00:00",
+    "sources": [
+      {
+        "name": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33540"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
+    "summary_he": "Wireshark release4.6.10fixes 39 vulnerabilities and 14 bugs.",
+    "details_he": ""
+  },
+  {
+    "id": "60186ad8378c1265",
+    "title_original": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+    "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+    "description": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council.The postHackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impactedappeared first onSecurityWeek.",
+    "source_name": "SecurityWeek",
+    "source_url": "https://www.securityweek.com",
+    "category": "cyber",
+    "published": "2026-11-29T08:30:58+00:00",
+    "fetched_at": "2026-11-29T13:09:59.244297+00:00",
+    "sources": [
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+    "summary_he": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council.The postHackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impactedappeared first onSecurityWeek.",
+    "details_he": ""
+  }
+]
