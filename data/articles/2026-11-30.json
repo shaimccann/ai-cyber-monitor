@@ -1,0 +1,216 @@
+[
+  {
+    "id": "03f016cf2464c7e0",
+    "title_original": "Read moreTry Claude",
+    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-11-30T15:09:18.604048+00:00",
+    "fetched_at": "2026-11-30T15:09:18.604048+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Read moreTry Claude",
+    "summary_he": "Read moreTry Claude",
+    "details_he": ""
+  },
+  {
+    "id": "c15769687cfb4076",
+    "title_original": "Try Claude",
+    "url": "https://claude.ai/",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-11-30T15:09:18.604048+00:00",
+    "fetched_at": "2026-11-30T15:09:18.604048+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://claude.ai/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Try Claude",
+    "summary_he": "Try Claude",
+    "details_he": ""
+  },
+  {
+    "id": "cc96186196530104",
+    "title_original": "Announcements",
+    "url": "https://www.anthropic.com/news/announcements",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-11-30T15:09:18.604048+00:00",
+    "fetched_at": "2026-11-30T15:09:18.604048+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/announcements"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Announcements",
+    "summary_he": "Announcements",
+    "details_he": ""
+  },
+  {
+    "id": "9ba04bacae0301d2",
+    "title_original": "Model DetailsFableMythos",
+    "url": "https://www.anthropic.com/claude/fable",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-11-30T15:09:18.604048+00:00",
+    "fetched_at": "2026-11-30T15:09:18.604048+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/fable"
+      },
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/mythos"
+      }
+    ],
+    "duplicate_count": 2,
+    "title_he": "Model DetailsFableMythos",
+    "summary_he": "Model DetailsFableMythos",
+    "details_he": ""
+  },
+  {
+    "id": "b72efc63e40c3bdb",
+    "title_original": "System CardView",
+    "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-11-30T15:09:18.604048+00:00",
+    "fetched_at": "2026-11-30T15:09:18.604048+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "System CardView",
+    "summary_he": "System CardView",
+    "details_he": ""
+  },
+  {
+    "id": "cd0b0b099c04b7dc",
+    "title_original": "30th November – Threat Intelligence Report",
+    "url": "https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/",
+    "description": "For the latest discoveries in cyber research for the week of 30th November, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES The US Air Force’s computing platform has been breached by attackers who reportedly exploited an undisclosed software vulnerability. The incident disrupted application migrations and software updates, potentially exposing sensitive military, personnel, and […]The post30th November – Threat Intelligence Reportappeared first onCheck Point Research.",
+    "source_name": "Check Point Research",
+    "source_url": "https://research.checkpoint.com",
+    "category": "cyber",
+    "published": "2026-11-30T14:54:33+00:00",
+    "fetched_at": "2026-11-30T15:09:26.212859+00:00",
+    "sources": [
+      {
+        "name": "Check Point Research",
+        "url": "https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "30th November – Threat Intelligence Report",
+    "summary_he": "For the latest discoveries in cyber research for the week of 30th November, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES The US Air Force’s computing platform has been breached by attackers who reportedly exploited an undisclosed software vulnerability. The incident disrupted application migrations and software updates, potentially exposing sensitive military, personnel, and […]The post30th November – Threat Intelligence Reportappeared first onCheck Point Research.",
+    "details_he": ""
+  },
+  {
+    "id": "5ea4fafc9184c89b",
+    "title_original": "Blinding LLM Agents | Open-Source Tool Aims to Defeat AI-Assisted Reverse Engineering",
+    "url": "https://www.sentinelone.com/labs/blinding-llm-agents-open-source-tool-aims-to-defeat-ai-assisted-reverse-engineering/",
+    "description": "An open-source tool built to defeat AI-assisted reverse engineering slows but fails to stop analysis, and its traps can double as detection signatures.",
+    "source_name": "SentinelOne Labs",
+    "source_url": "https://www.sentinelone.com",
+    "category": "cyber",
+    "published": "2026-11-30T14:00:00+00:00",
+    "fetched_at": "2026-11-30T15:09:25.858501+00:00",
+    "sources": [
+      {
+        "name": "SentinelOne Labs",
+        "url": "https://www.sentinelone.com/labs/blinding-llm-agents-open-source-tool-aims-to-defeat-ai-assisted-reverse-engineering/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Blinding LLM Agents | Open-Source Tool Aims to Defeat AI-Assisted Reverse Engineering",
+    "summary_he": "An open-source tool built to defeat AI-assisted reverse engineering slows but fails to stop analysis, and its traps can double as detection signatures.",
+    "details_he": ""
+  },
+  {
+    "id": "858740b11d26a213",
+    "title_original": "Wiz at Re:Invent: Secure AI with the breadth, depth, and speed it demands",
+    "url": "https://www.wiz.io/blog/wiz-at-reinvent-2026",
+    "description": "Announcing new capabilities to help teams stay ahead of AI-powered attackers and agentic innovation, with deeper coverage and AI understanding from code to runtime",
+    "source_name": "Wiz Blog",
+    "source_url": "https://www.wiz.io/blog",
+    "category": "cyber",
+    "published": "2026-11-30T13:01:02+00:00",
+    "fetched_at": "2026-11-30T15:09:26.383862+00:00",
+    "sources": [
+      {
+        "name": "Wiz Blog",
+        "url": "https://www.wiz.io/blog/wiz-at-reinvent-2026"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Wiz at Re:Invent: Secure AI with the breadth, depth, and speed it demands",
+    "summary_he": "Announcing new capabilities to help teams stay ahead of AI-powered attackers and agentic innovation, with deeper coverage and AI understanding from code to runtime",
+    "details_he": ""
+  },
+  {
+    "id": "13e5849f8b585a52",
+    "title_original": "Securing Every Agent: Check Point and Microsoft Agent 365",
+    "url": "https://blog.checkpoint.com/security/securing-every-agent-check-point-and-microsoft-agent-365/",
+    "description": "Your agents are already at work. Some are registered, have owners, and sit inside your governance process. Others may be running before your security team knows they exist. To address these issues, Check Point was one of Microsoft’s partners co-presenting a Microsoft Agent 365 integration at Microsoft Ignite 2026. Rob Parrish, Head of Product for AI Agent Security at Check Point, provided a demo of the integration showing how Microsoft Agent 365 and Check Point’s AI Agent Security work together to cover both groups. What Agent 365 does for Microsoft customers Microsoft Agent 365 is the observability platform for AI. […]The postSecuring Every Agent: Check Point and Microsoft Agent 365appeared first onCheck Point Blog.",
+    "source_name": "Check Point Blog",
+    "source_url": "https://blog.checkpoint.com",
+    "category": "cyber",
+    "published": "2026-11-30T13:00:39+00:00",
+    "fetched_at": "2026-11-30T15:09:30.282188+00:00",
+    "sources": [
+      {
+        "name": "Check Point Blog",
+        "url": "https://blog.checkpoint.com/security/securing-every-agent-check-point-and-microsoft-agent-365/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Securing Every Agent: Check Point and Microsoft Agent 365",
+    "summary_he": "Your agents are already at work. Some are registered, have owners, and sit inside your governance process. Others may be running before your security team knows they exist. To address these issues, Check Point was one of Microsoft’s partners co-presenting a Microsoft Agent 365 integration at Microsoft Ignite 2026. Rob Parrish, Head of Product for AI Agent Security at Check Point, provided a demo of the integration showing how Microsoft Agent 365 and Check Point’s AI Agent Security work together to cover both groups. What Agent 365 does for Microsoft customers Microsoft Agent 365 is the observability platform for AI. […]The postSecuring Every Agent: Check Point and Microsoft Agent 365appeared first onCheck Point Blog.",
+    "details_he": ""
+  },
+  {
+    "id": "62571bac3ff2e153",
+    "title_original": "At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On",
+    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
+    "description": "",
+    "source_name": "CrowdStrike Blog",
+    "source_url": "https://www.crowdstrike.com/blog/",
+    "category": "cyber",
+    "published": "2026-11-30T00:00:00-08:00",
+    "fetched_at": "2026-11-30T15:09:24.176091+00:00",
+    "sources": [
+      {
+        "name": "CrowdStrike Blog",
+        "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On",
+    "summary_he": "At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On",
+    "details_he": ""
+  }
+]
