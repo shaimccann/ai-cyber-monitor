@@ -1,0 +1,216 @@
+[
+  {
+    "id": "1e8b0505afad0d90",
+    "title_original": "Read moreTry Claude",
+    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-01T22:25:38.557966+00:00",
+    "fetched_at": "2026-12-01T22:25:38.557966+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Read moreTry Claude",
+    "summary_he": "Read moreTry Claude",
+    "details_he": ""
+  },
+  {
+    "id": "bc640af4f6b80a2a",
+    "title_original": "Try Claude",
+    "url": "https://claude.ai/",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-01T22:25:38.557966+00:00",
+    "fetched_at": "2026-12-01T22:25:38.557966+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://claude.ai/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Try Claude",
+    "summary_he": "Try Claude",
+    "details_he": ""
+  },
+  {
+    "id": "7f8f49fde3c1cb49",
+    "title_original": "Announcements",
+    "url": "https://www.anthropic.com/news/announcements",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-01T22:25:38.557966+00:00",
+    "fetched_at": "2026-12-01T22:25:38.557966+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/announcements"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Announcements",
+    "summary_he": "Announcements",
+    "details_he": ""
+  },
+  {
+    "id": "e61daea2400555b6",
+    "title_original": "Model DetailsFableMythos",
+    "url": "https://www.anthropic.com/claude/fable",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-01T22:25:38.557966+00:00",
+    "fetched_at": "2026-12-01T22:25:38.557966+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/fable"
+      },
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/mythos"
+      }
+    ],
+    "duplicate_count": 2,
+    "title_he": "Model DetailsFableMythos",
+    "summary_he": "Model DetailsFableMythos",
+    "details_he": ""
+  },
+  {
+    "id": "240fcca39aa471e5",
+    "title_original": "System CardView",
+    "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-01T22:25:38.557966+00:00",
+    "fetched_at": "2026-12-01T22:25:38.557966+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "System CardView",
+    "summary_he": "System CardView",
+    "details_he": ""
+  },
+  {
+    "id": "6db83b4dd6978099",
+    "title_original": "Black October and This Moment in Cybersecurity",
+    "url": "https://unit42.paloaltonetworks.com/black-october/",
+    "description": "Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment.The postBlack October and This Moment in Cybersecurityappeared first onUnit 42.",
+    "source_name": "Palo Alto Unit 42",
+    "source_url": "https://unit42.paloaltonetworks.com",
+    "category": "cyber",
+    "published": "2026-12-01T21:45:59+00:00",
+    "fetched_at": "2026-12-01T22:25:46.431179+00:00",
+    "sources": [
+      {
+        "name": "Palo Alto Unit 42",
+        "url": "https://unit42.paloaltonetworks.com/black-october/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Black October and This Moment in Cybersecurity",
+    "summary_he": "Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment.The postBlack October and This Moment in Cybersecurityappeared first onUnit 42.",
+    "details_he": ""
+  },
+  {
+    "id": "6c5e1ddce1498ffd",
+    "title_original": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
+    "description": "​We’re honored that Microsoft has been named a Leader in the inaugural Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems.The postMicrosoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systemsappeared first onMicrosoft Security Blog.",
+    "source_name": "Microsoft Security",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/",
+    "category": "cyber",
+    "published": "2026-12-01T17:00:00+00:00",
+    "fetched_at": "2026-12-01T22:25:43.127183+00:00",
+    "sources": [
+      {
+        "name": "Microsoft Security",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
+    "summary_he": "​We’re honored that Microsoft has been named a Leader in the inaugural Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems.The postMicrosoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systemsappeared first onMicrosoft Security Blog.",
+    "details_he": ""
+  },
+  {
+    "id": "dab2f5c48daf47b3",
+    "title_original": "SASE Has to Protect More Than the Login",
+    "url": "https://blog.checkpoint.com/security/sase-has-to-protect-more-than-the-login/",
+    "description": "Modern Work Creates Risk Before, During, and After the Connection Connecting a user from an approved device to an authorized application can be secure. But it’s just one aspect of everyday work that needs protection. A user could start by browsing the internet, move data into a SaaS platform, connect a third-party application, or use an AI tool to complete a task. None of that is unusual. But any of it can introduce risk that authentication alone can’t address. SASE began as a way to connect and protect distributed users and locations. Its role now extends across the full working […]The postSASE Has to Protect More Than the Loginappeared first onCheck Point Blog.",
+    "source_name": "Check Point Blog",
+    "source_url": "https://blog.checkpoint.com",
+    "category": "cyber",
+    "published": "2026-12-01T13:00:42+00:00",
+    "fetched_at": "2026-12-01T22:25:53.507004+00:00",
+    "sources": [
+      {
+        "name": "Check Point Blog",
+        "url": "https://blog.checkpoint.com/security/sase-has-to-protect-more-than-the-login/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "SASE Has to Protect More Than the Login",
+    "summary_he": "Modern Work Creates Risk Before, During, and After the Connection Connecting a user from an approved device to an authorized application can be secure. But it’s just one aspect of everyday work that needs protection. A user could start by browsing the internet, move data into a SaaS platform, connect a third-party application, or use an AI tool to complete a task. None of that is unusual. But any of it can introduce risk that authentication alone can’t address. SASE began as a way to connect and protect distributed users and locations. Its role now extends across the full working […]The postSASE Has to Protect More Than the Loginappeared first onCheck Point Blog.",
+    "details_he": ""
+  },
+  {
+    "id": "7c837f2d1f8f78ce",
+    "title_original": "Wiz Green Agent is now generally available: Remediate risks at AI speed",
+    "url": "https://www.wiz.io/blog/wiz-green-agent-generally-available",
+    "description": "As agentic attacks compress the time to exploit, Wiz helps teams go from investigation to verified fix in minutes at their chosen level of autonomy",
+    "source_name": "Wiz Blog",
+    "source_url": "https://www.wiz.io/blog",
+    "category": "cyber",
+    "published": "2026-12-01T13:00:05+00:00",
+    "fetched_at": "2026-12-01T22:25:48.559835+00:00",
+    "sources": [
+      {
+        "name": "Wiz Blog",
+        "url": "https://www.wiz.io/blog/wiz-green-agent-generally-available"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Wiz Green Agent is now generally available: Remediate risks at AI speed",
+    "summary_he": "As agentic attacks compress the time to exploit, Wiz helps teams go from investigation to verified fix in minutes at their chosen level of autonomy",
+    "details_he": ""
+  },
+  {
+    "id": "def4afa402d255bc",
+    "title_original": "Exploits and vulnerabilities in Q3 2026",
+    "url": "https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/",
+    "description": "This report covers statistics on vulnerabilities, exploits, and C2 frameworks in Q3 2026. We continue to describe noteworthy vulnerabilities observed during the quarter, including issues in AI tools.",
+    "source_name": "Kaspersky Securelist",
+    "source_url": "https://securelist.com",
+    "category": "cyber",
+    "published": "2026-12-01T10:00:35+00:00",
+    "fetched_at": "2026-12-01T22:25:46.597050+00:00",
+    "sources": [
+      {
+        "name": "Kaspersky Securelist",
+        "url": "https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Exploits and vulnerabilities in Q3 2026",
+    "summary_he": "This report covers statistics on vulnerabilities, exploits, and C2 frameworks in Q3 2026. We continue to describe noteworthy vulnerabilities observed during the quarter, including issues in AI tools.",
+    "details_he": ""
+  }
+]
