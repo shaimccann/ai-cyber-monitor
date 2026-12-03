@@ -1,0 +1,216 @@
+[
+  {
+    "id": "0691a5817149abfe",
+    "title_original": "Read moreTry Claude",
+    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-03T03:37:14.129282+00:00",
+    "fetched_at": "2026-12-03T03:37:14.129282+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Read moreTry Claude",
+    "summary_he": "Read moreTry Claude",
+    "details_he": ""
+  },
+  {
+    "id": "a1bc4225c4428ff5",
+    "title_original": "Try Claude",
+    "url": "https://claude.ai/",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-03T03:37:14.129282+00:00",
+    "fetched_at": "2026-12-03T03:37:14.129282+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://claude.ai/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Try Claude",
+    "summary_he": "Try Claude",
+    "details_he": ""
+  },
+  {
+    "id": "9f914f8b5088a0cb",
+    "title_original": "Announcements",
+    "url": "https://www.anthropic.com/news/announcements",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-03T03:37:14.129282+00:00",
+    "fetched_at": "2026-12-03T03:37:14.129282+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/announcements"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Announcements",
+    "summary_he": "Announcements",
+    "details_he": ""
+  },
+  {
+    "id": "3750a554cf3f9de8",
+    "title_original": "Model DetailsFableMythos",
+    "url": "https://www.anthropic.com/claude/fable",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-03T03:37:14.129282+00:00",
+    "fetched_at": "2026-12-03T03:37:14.129282+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/fable"
+      },
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/mythos"
+      }
+    ],
+    "duplicate_count": 2,
+    "title_he": "Model DetailsFableMythos",
+    "summary_he": "Model DetailsFableMythos",
+    "details_he": ""
+  },
+  {
+    "id": "937693c013a27731",
+    "title_original": "System CardView",
+    "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-03T03:37:14.129282+00:00",
+    "fetched_at": "2026-12-03T03:37:14.129282+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "System CardView",
+    "summary_he": "System CardView",
+    "details_he": ""
+  },
+  {
+    "id": "ae10463e4a9568cc",
+    "title_original": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+    "description": "Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices.The postUnpacking the SoftwareOK attack chain: A Python RAT and native backdoorappeared first onMicrosoft Security Blog.",
+    "source_name": "Microsoft Security",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/",
+    "category": "cyber",
+    "published": "2026-12-03T02:34:26+00:00",
+    "fetched_at": "2026-12-03T03:37:16.428282+00:00",
+    "sources": [
+      {
+        "name": "Microsoft Security",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+    "summary_he": "Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices.The postUnpacking the SoftwareOK attack chain: A Python RAT and native backdoorappeared first onMicrosoft Security Blog.",
+    "details_he": ""
+  },
+  {
+    "id": "d4365a0133138540",
+    "title_original": "Perspectives on the Cryptographic Threat Horizon",
+    "url": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/",
+    "description": "Quantum readiness requires moving past single-algorithm encryption. With threat actors already preparing, operationalizing crypto-agility is essential.The postPerspectives on the Cryptographic Threat Horizonappeared first onUnit 42.",
+    "source_name": "Palo Alto Unit 42",
+    "source_url": "https://unit42.paloaltonetworks.com",
+    "category": "cyber",
+    "published": "2026-12-02T23:00:38+00:00",
+    "fetched_at": "2026-12-03T03:37:18.995509+00:00",
+    "sources": [
+      {
+        "name": "Palo Alto Unit 42",
+        "url": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Perspectives on the Cryptographic Threat Horizon",
+    "summary_he": "Quantum readiness requires moving past single-algorithm encryption. With threat actors already preparing, operationalizing crypto-agility is essential.The postPerspectives on the Cryptographic Threat Horizonappeared first onUnit 42.",
+    "details_he": ""
+  },
+  {
+    "id": "0aff07a456b08ab6",
+    "title_original": "Agents in the SOC: Data You Own, Verdicts You Can Inspect, Limits You Set",
+    "url": "https://www.sentinelone.com/blog/agents-in-the-soc-data-you-own-verdicts-you-can-inspect-limits-you-set/",
+    "description": "Discover three questions SecOps teams must ask before trusting an autonomous SOC platform: data visibility, verdict justification, and response limits.",
+    "source_name": "SentinelOne Labs",
+    "source_url": "https://www.sentinelone.com",
+    "category": "cyber",
+    "published": "2026-12-02T18:42:14+00:00",
+    "fetched_at": "2026-12-03T03:37:20.137115+00:00",
+    "sources": [
+      {
+        "name": "SentinelOne Labs",
+        "url": "https://www.sentinelone.com/blog/agents-in-the-soc-data-you-own-verdicts-you-can-inspect-limits-you-set/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Agents in the SOC: Data You Own, Verdicts You Can Inspect, Limits You Set",
+    "summary_he": "Discover three questions SecOps teams must ask before trusting an autonomous SOC platform: data visibility, verdict justification, and response limits.",
+    "details_he": ""
+  },
+  {
+    "id": "4533a1734f72894f",
+    "title_original": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+    "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+    "description": "We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands.The postNeural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systemsappeared first onUnit 42.",
+    "source_name": "Palo Alto Unit 42",
+    "source_url": "https://unit42.paloaltonetworks.com",
+    "category": "cyber",
+    "published": "2026-12-02T15:00:42+00:00",
+    "fetched_at": "2026-12-03T03:37:18.995509+00:00",
+    "sources": [
+      {
+        "name": "Palo Alto Unit 42",
+        "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+    "summary_he": "We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands.The postNeural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systemsappeared first onUnit 42.",
+    "details_he": ""
+  },
+  {
+    "id": "11df92dfb07fa746",
+    "title_original": "LABScon26 Replay | Chips on the Move: Export Controls, Evasion, and the Race for Compute",
+    "url": "https://www.sentinelone.com/labs/labscon26-replay-chips-on-the-move-export-controls-evasion-and-the-race-for-compute/",
+    "description": "Melissa Griffith asks when diverted chips become a strategic threat, contrasting drone parts in Ukraine with the uncertain flow of AI compute into China.",
+    "source_name": "SentinelOne Labs",
+    "source_url": "https://www.sentinelone.com",
+    "category": "cyber",
+    "published": "2026-12-02T14:00:03+00:00",
+    "fetched_at": "2026-12-03T03:37:20.137115+00:00",
+    "sources": [
+      {
+        "name": "SentinelOne Labs",
+        "url": "https://www.sentinelone.com/labs/labscon26-replay-chips-on-the-move-export-controls-evasion-and-the-race-for-compute/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "LABScon26 Replay | Chips on the Move: Export Controls, Evasion, and the Race for Compute",
+    "summary_he": "Melissa Griffith asks when diverted chips become a strategic threat, contrasting drone parts in Ukraine with the uncertain flow of AI compute into China.",
+    "details_he": ""
+  }
+]

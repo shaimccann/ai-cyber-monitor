@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01T22:26:00.919749+00:00",
+  "timestamp": "2026-12-03T03:37:28.320313+00:00",
   "errors": [
     {
       "title": "Read moreTry Claude",
@@ -32,31 +32,31 @@
       "has_details": false
     },
     {
-      "title": "Black October and This Moment in Cybersecurity",
+      "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
     },
     {
-      "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrat",
+      "title": "Perspectives on the Cryptographic Threat Horizon",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
     },
     {
-      "title": "SASE Has to Protect More Than the Login",
+      "title": "Agents in the SOC: Data You Own, Verdicts You Can Inspect, Limits You Set",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
     },
     {
-      "title": "Wiz Green Agent is now generally available: Remediate risks at AI speed",
+      "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Atta",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
     },
     {
-      "title": "Exploits and vulnerabilities in Q3 2026",
+      "title": "LABScon26 Replay | Chips on the Move: Export Controls, Evasion, and the Race for",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
@@ -66,6 +66,6 @@
   "api_test_detail": "model=llama-3.1-8b-instant, error=NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
   "success": 0,
   "fallback": 10,
-  "total_scanned": 122,
+  "total_scanned": 93,
   "selected": 10
 }
