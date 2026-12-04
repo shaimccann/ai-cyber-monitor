@@ -1,0 +1,216 @@
+[
+  {
+    "id": "70fcba5195d845ac",
+    "title_original": "Read moreTry Claude",
+    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-04T05:05:32.485353+00:00",
+    "fetched_at": "2026-12-04T05:05:32.485353+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Read moreTry Claude",
+    "summary_he": "Read moreTry Claude",
+    "details_he": ""
+  },
+  {
+    "id": "55fe23052f3f6376",
+    "title_original": "Try Claude",
+    "url": "https://claude.ai/",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-04T05:05:32.485353+00:00",
+    "fetched_at": "2026-12-04T05:05:32.485353+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://claude.ai/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Try Claude",
+    "summary_he": "Try Claude",
+    "details_he": ""
+  },
+  {
+    "id": "8ef5843771af24cb",
+    "title_original": "Announcements",
+    "url": "https://www.anthropic.com/news/announcements",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-04T05:05:32.485353+00:00",
+    "fetched_at": "2026-12-04T05:05:32.485353+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/announcements"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Announcements",
+    "summary_he": "Announcements",
+    "details_he": ""
+  },
+  {
+    "id": "509ea0107aaa2ed4",
+    "title_original": "Model DetailsFableMythos",
+    "url": "https://www.anthropic.com/claude/fable",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-04T05:05:32.485353+00:00",
+    "fetched_at": "2026-12-04T05:05:32.485353+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/fable"
+      },
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/mythos"
+      }
+    ],
+    "duplicate_count": 2,
+    "title_he": "Model DetailsFableMythos",
+    "summary_he": "Model DetailsFableMythos",
+    "details_he": ""
+  },
+  {
+    "id": "d21b313052b3de38",
+    "title_original": "System CardView",
+    "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-04T05:05:32.485353+00:00",
+    "fetched_at": "2026-12-04T05:05:32.485353+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "System CardView",
+    "summary_he": "System CardView",
+    "details_he": ""
+  },
+  {
+    "id": "23050092b232932f",
+    "title_original": "The Risk of Consumer-to-Corporate Re-Sent Emails",
+    "url": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/",
+    "description": "Automated rules re-sending personal email to corporate inboxes can allow phishing messages to bypass secure email gateways.The postThe Risk of Consumer-to-Corporate Re-Sent Emailsappeared first onUnit 42.",
+    "source_name": "Palo Alto Unit 42",
+    "source_url": "https://unit42.paloaltonetworks.com",
+    "category": "cyber",
+    "published": "2026-12-03T23:00:13+00:00",
+    "fetched_at": "2026-12-04T05:05:40.581325+00:00",
+    "sources": [
+      {
+        "name": "Palo Alto Unit 42",
+        "url": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "The Risk of Consumer-to-Corporate Re-Sent Emails",
+    "summary_he": "Automated rules re-sending personal email to corporate inboxes can allow phishing messages to bypass secure email gateways.The postThe Risk of Consumer-to-Corporate Re-Sent Emailsappeared first onUnit 42.",
+    "details_he": ""
+  },
+  {
+    "id": "027c2eb402ddd186",
+    "title_original": "Answering the NSA's Post-Quantum Call | How SentinelOne Helps Customers Find Weak Encryption",
+    "url": "https://www.sentinelone.com/blog/answering-the-nsa-s-post-quantum-call-how-sentinelone-helps-customers-find-weak-encryption/",
+    "description": "Learn how to accelerate your post-quantum cryptography migration and find weak encryption using SentinelOne's PQC Readiness dashboard and hunt queries.",
+    "source_name": "SentinelOne Labs",
+    "source_url": "https://www.sentinelone.com",
+    "category": "cyber",
+    "published": "2026-12-03T22:38:51+00:00",
+    "fetched_at": "2026-12-04T05:05:42.300344+00:00",
+    "sources": [
+      {
+        "name": "SentinelOne Labs",
+        "url": "https://www.sentinelone.com/blog/answering-the-nsa-s-post-quantum-call-how-sentinelone-helps-customers-find-weak-encryption/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Answering the NSA's Post-Quantum Call | How SentinelOne Helps Customers Find Weak Encryption",
+    "summary_he": "Learn how to accelerate your post-quantum cryptography migration and find weak encryption using SentinelOne's PQC Readiness dashboard and hunt queries.",
+    "details_he": ""
+  },
+  {
+    "id": "70629218dd605a7c",
+    "title_original": "Wiz for PQC Readiness: From Cryptographic Inventory to Enforced Migration",
+    "url": "https://www.wiz.io/blog/wiz-pqc-readiness-cryptographic-agility",
+    "description": "Accelerate post-quantum cryptography migration with Wiz for PQC Readiness: continuous CBOM inventory, Security Graph risk prioritization, and guardrails.",
+    "source_name": "Wiz Blog",
+    "source_url": "https://www.wiz.io/blog",
+    "category": "cyber",
+    "published": "2026-12-03T20:09:17+00:00",
+    "fetched_at": "2026-12-04T05:05:43.249092+00:00",
+    "sources": [
+      {
+        "name": "Wiz Blog",
+        "url": "https://www.wiz.io/blog/wiz-pqc-readiness-cryptographic-agility"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Wiz for PQC Readiness: From Cryptographic Inventory to Enforced Migration",
+    "summary_he": "Accelerate post-quantum cryptography migration with Wiz for PQC Readiness: continuous CBOM inventory, Security Graph risk prioritization, and guardrails.",
+    "details_he": ""
+  },
+  {
+    "id": "20194a94c251f891",
+    "title_original": "Post-quantum cryptography: what happened and what to do this week",
+    "url": "https://blog.checkpoint.com/security/post-quantum-cryptography-what-happened-and-what-to-do-this-week/",
+    "description": "This week the NSA told the organizations that run national security systems, and the vendors that supply them, to move to post-quantum cryptography (PQC) now. The warning sounds like an emergency, but nothing published shows a break in the encryption in use today. What changed is the pace. The move to PQC now has a deadline, and because this will take years to complete, the planning has to start today as a project with a schedule instead of a scramble. Below, we explain what happened this week, why it matters to your business, where Check Point stands, and the six […]The postPost-quantum cryptography: what happened and what to do this weekappeared first onCheck Point Blog.",
+    "source_name": "Check Point Blog",
+    "source_url": "https://blog.checkpoint.com",
+    "category": "cyber",
+    "published": "2026-12-03T19:24:09+00:00",
+    "fetched_at": "2026-12-04T05:05:48.964249+00:00",
+    "sources": [
+      {
+        "name": "Check Point Blog",
+        "url": "https://blog.checkpoint.com/security/post-quantum-cryptography-what-happened-and-what-to-do-this-week/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Post-quantum cryptography: what happened and what to do this week",
+    "summary_he": "This week the NSA told the organizations that run national security systems, and the vendors that supply them, to move to post-quantum cryptography (PQC) now. The warning sounds like an emergency, but nothing published shows a break in the encryption in use today. What changed is the pace. The move to PQC now has a deadline, and because this will take years to complete, the planning has to start today as a project with a schedule instead of a scramble. Below, we explain what happened this week, why it matters to your business, where Check Point stands, and the six […]The postPost-quantum cryptography: what happened and what to do this weekappeared first onCheck Point Blog.",
+    "details_he": ""
+  },
+  {
+    "id": "c103e3e1d111f7ed",
+    "title_original": "Pentera and Cyera",
+    "url": "https://pentera.io/blog/pentera-cyera-integration/",
+    "description": "Integration powered by Pentera’s Validation-on-Demand (VOD) frameworkThe postPentera and Cyeraappeared first onPentera.",
+    "source_name": "Pentera Blog",
+    "source_url": "https://pentera.io/blog",
+    "category": "cyber",
+    "published": "2026-12-03T18:27:16+00:00",
+    "fetched_at": "2026-12-04T05:05:44.490337+00:00",
+    "sources": [
+      {
+        "name": "Pentera Blog",
+        "url": "https://pentera.io/blog/pentera-cyera-integration/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Pentera and Cyera",
+    "summary_he": "Integration powered by Pentera’s Validation-on-Demand (VOD) frameworkThe postPentera and Cyeraappeared first onPentera.",
+    "details_he": ""
+  }
+]
