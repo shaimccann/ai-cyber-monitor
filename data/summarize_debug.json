@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T13:10:28.916827+00:00",
+  "timestamp": "2026-12-06T13:10:42.440631+00:00",
   "errors": [
     {
       "title": "Read moreTry Claude",
@@ -32,31 +32,19 @@
       "has_details": false
     },
     {
-      "title": "The Good, the Bad and the Ugly in Cybersecurity - Week 49 (2026)",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Mo",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
     },
     {
-      "title": "Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox P",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infr",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
     },
     {
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography ",
-      "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
-      "summary_preview": "",
-      "has_details": false
-    },
-    {
-      "title": "The State of Cybersecurity in the Age of AI",
-      "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
-      "summary_preview": "",
-      "has_details": false
-    },
-    {
-      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
@@ -65,7 +53,7 @@
   "api_test": "FAILED",
   "api_test_detail": "model=llama-3.1-8b-instant, error=NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
   "success": 0,
-  "fallback": 10,
-  "total_scanned": 49,
-  "selected": 10
+  "fallback": 8,
+  "total_scanned": 26,
+  "selected": 8
 }
