@@ -1,0 +1,216 @@
+[
+  {
+    "id": "1d51f57f28638342",
+    "title_original": "Read moreTry Claude",
+    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-07T14:58:59.117470+00:00",
+    "fetched_at": "2026-12-07T14:58:59.117470+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Read moreTry Claude",
+    "summary_he": "Read moreTry Claude",
+    "details_he": ""
+  },
+  {
+    "id": "bf20003d59c88f93",
+    "title_original": "Try Claude",
+    "url": "https://claude.ai/",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-07T14:58:59.117470+00:00",
+    "fetched_at": "2026-12-07T14:58:59.117470+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://claude.ai/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Try Claude",
+    "summary_he": "Try Claude",
+    "details_he": ""
+  },
+  {
+    "id": "30cd9ffc1c84bb39",
+    "title_original": "Announcements",
+    "url": "https://www.anthropic.com/news/announcements",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-07T14:58:59.117470+00:00",
+    "fetched_at": "2026-12-07T14:58:59.117470+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/announcements"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Announcements",
+    "summary_he": "Announcements",
+    "details_he": ""
+  },
+  {
+    "id": "983c0fe68ab15ce1",
+    "title_original": "Model DetailsFableMythos",
+    "url": "https://www.anthropic.com/claude/fable",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-07T14:58:59.117470+00:00",
+    "fetched_at": "2026-12-07T14:58:59.117470+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/fable"
+      },
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/mythos"
+      }
+    ],
+    "duplicate_count": 2,
+    "title_he": "Model DetailsFableMythos",
+    "summary_he": "Model DetailsFableMythos",
+    "details_he": ""
+  },
+  {
+    "id": "e82275ba4bca0e68",
+    "title_original": "System CardView",
+    "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-07T14:58:59.117470+00:00",
+    "fetched_at": "2026-12-07T14:58:59.117470+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "System CardView",
+    "summary_he": "System CardView",
+    "details_he": ""
+  },
+  {
+    "id": "56bd1fffe11dde0e",
+    "title_original": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
+    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
+    "description": "",
+    "source_name": "CrowdStrike Blog",
+    "source_url": "https://www.crowdstrike.com/blog/",
+    "category": "cyber",
+    "published": "2026-12-07T00:00:00-06:00",
+    "fetched_at": "2026-12-07T14:59:05.108354+00:00",
+    "sources": [
+      {
+        "name": "CrowdStrike Blog",
+        "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
+    "summary_he": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
+    "details_he": ""
+  },
+  {
+    "id": "db979e10e49d85c3",
+    "title_original": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+    "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+    "description": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family.\n\n\"Poland was ruled for years by an organized criminal group,\" Tusk wrote in an X post, referring to the Law and Justice (",
+    "source_name": "The Hacker News",
+    "source_url": "https://thehackernews.com",
+    "category": "cyber",
+    "published": "2026-12-07T17:09:40+05:30",
+    "fetched_at": "2026-12-07T14:59:01.768922+00:00",
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+    "summary_he": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family.\n\n\"Poland was ruled for years by an organized criminal group,\" Tusk wrote in an X post, referring to the Law and Justice (",
+    "details_he": ""
+  },
+  {
+    "id": "83623d73b4a93f1d",
+    "title_original": "Greece takes tax portal offline amid investigation into cyberattack",
+    "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
+    "description": "Greece’s online tax portal, myAADE, was temporarily taken offline for nearly three hours on Saturday. Officials have so far found no evidence that citizens’ personal data was leaked.",
+    "source_name": "The Record",
+    "source_url": "https://therecord.media",
+    "category": "cyber",
+    "published": "2026-12-07T14:32:00+00:00",
+    "fetched_at": "2026-12-07T14:59:02.782962+00:00",
+    "sources": [
+      {
+        "name": "The Record",
+        "url": "https://therecord.media/greece-tax-portal-myaade-disruption"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Greece takes tax portal offline amid investigation into cyberattack",
+    "summary_he": "Greece’s online tax portal, myAADE, was temporarily taken offline for nearly three hours on Saturday. Officials have so far found no evidence that citizens’ personal data was leaked.",
+    "details_he": ""
+  },
+  {
+    "id": "fe08ed281b65afbe",
+    "title_original": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
+    "url": "https://therecord.media/reddit-online-safety-uk-fine",
+    "description": "The social media platform Reddit has agreed to abandon its appeal to overturn a nearly $19 million fine from the U.K.’s data protection regulator for allegedly failing to protect children from harm.",
+    "source_name": "The Record",
+    "source_url": "https://therecord.media",
+    "category": "cyber",
+    "published": "2026-12-07T14:30:00+00:00",
+    "fetched_at": "2026-12-07T14:59:02.782962+00:00",
+    "sources": [
+      {
+        "name": "The Record",
+        "url": "https://therecord.media/reddit-online-safety-uk-fine"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
+    "summary_he": "The social media platform Reddit has agreed to abandon its appeal to overturn a nearly $19 million fine from the U.K.’s data protection regulator for allegedly failing to protect children from harm.",
+    "details_he": ""
+  },
+  {
+    "id": "bfff241950a86bfc",
+    "title_original": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+    "url": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
+    "description": "The company will expand its engineering and deployment teams to reach more finance and national security organizations in the US.The postMethod Security Hits $1.4 Billion Valuation With $140 Million Series Bappeared first onSecurityWeek.",
+    "source_name": "SecurityWeek",
+    "source_url": "https://www.securityweek.com",
+    "category": "cyber",
+    "published": "2026-12-07T14:26:42+00:00",
+    "fetched_at": "2026-12-07T14:59:02.436710+00:00",
+    "sources": [
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+    "summary_he": "The company will expand its engineering and deployment teams to reach more finance and national security organizations in the US.The postMethod Security Hits $1.4 Billion Valuation With $140 Million Series Bappeared first onSecurityWeek.",
+    "details_he": ""
+  }
+]
