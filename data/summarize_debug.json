@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T14:59:20.608087+00:00",
+  "timestamp": "2026-12-08T15:21:51.145155+00:00",
   "errors": [
     {
       "title": "Read moreTry Claude",
@@ -32,31 +32,31 @@
       "has_details": false
     },
     {
-      "title": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
+      "title": "What Autonomous Offensive Testing Reveals About Modern Cloud Exploitability",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
     },
     {
-      "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyw",
+      "title": "Check Point Exposure Management Adds Post-Quantum Readiness Scanning",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
     },
     {
-      "title": "Greece takes tax portal offline amid investigation into cyberattack",
+      "title": "November 2026 Cyber Threat Landscape: Record Ransomware, Rising GenAI Risk and n",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
     },
     {
-      "title": "Reddit agrees to nearly $19 million fine over alleged UK online child safety vio",
+      "title": "Kaspersky Security Bulletin 2026. Statistics",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
     },
     {
-      "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+      "title": "Cato AI Gateway controls and secures AI apps and agents from one place",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
@@ -66,6 +66,6 @@
   "api_test_detail": "model=llama-3.1-8b-instant, error=NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
   "success": 0,
   "fallback": 10,
-  "total_scanned": 71,
+  "total_scanned": 96,
   "selected": 10
 }

@@ -1,0 +1,216 @@
+[
+  {
+    "id": "b2e01c298258b8cb",
+    "title_original": "Read moreTry Claude",
+    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-08T15:21:29.974300+00:00",
+    "fetched_at": "2026-12-08T15:21:29.974300+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Read moreTry Claude",
+    "summary_he": "Read moreTry Claude",
+    "details_he": ""
+  },
+  {
+    "id": "f70b8bad3cd6adff",
+    "title_original": "Try Claude",
+    "url": "https://claude.ai/",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-08T15:21:29.974300+00:00",
+    "fetched_at": "2026-12-08T15:21:29.974300+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://claude.ai/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Try Claude",
+    "summary_he": "Try Claude",
+    "details_he": ""
+  },
+  {
+    "id": "cd7d0d7001b6f4da",
+    "title_original": "Announcements",
+    "url": "https://www.anthropic.com/news/announcements",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-08T15:21:29.974300+00:00",
+    "fetched_at": "2026-12-08T15:21:29.974300+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/announcements"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Announcements",
+    "summary_he": "Announcements",
+    "details_he": ""
+  },
+  {
+    "id": "34f172bd4368498a",
+    "title_original": "Model DetailsFableMythos",
+    "url": "https://www.anthropic.com/claude/fable",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-08T15:21:29.974300+00:00",
+    "fetched_at": "2026-12-08T15:21:29.974300+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/fable"
+      },
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/mythos"
+      }
+    ],
+    "duplicate_count": 2,
+    "title_he": "Model DetailsFableMythos",
+    "summary_he": "Model DetailsFableMythos",
+    "details_he": ""
+  },
+  {
+    "id": "dcad7b8d881c708d",
+    "title_original": "System CardView",
+    "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-08T15:21:29.974300+00:00",
+    "fetched_at": "2026-12-08T15:21:29.974300+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "System CardView",
+    "summary_he": "System CardView",
+    "details_he": ""
+  },
+  {
+    "id": "63ad0add6f6ff287",
+    "title_original": "What Autonomous Offensive Testing Reveals About Modern Cloud Exploitability",
+    "url": "https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways",
+    "description": "New empirical telemetry from Wiz Research shows how AI has shifted external risk from known CVEs to broken business logic, missing auth checks, and internal data leaks.",
+    "source_name": "Wiz Blog",
+    "source_url": "https://www.wiz.io/blog",
+    "category": "cyber",
+    "published": "2026-12-08T14:30:03+00:00",
+    "fetched_at": "2026-12-08T15:21:41.448401+00:00",
+    "sources": [
+      {
+        "name": "Wiz Blog",
+        "url": "https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "What Autonomous Offensive Testing Reveals About Modern Cloud Exploitability",
+    "summary_he": "New empirical telemetry from Wiz Research shows how AI has shifted external risk from known CVEs to broken business logic, missing auth checks, and internal data leaks.",
+    "details_he": ""
+  },
+  {
+    "id": "faba61698daa8db9",
+    "title_original": "Check Point Exposure Management Adds Post-Quantum Readiness Scanning",
+    "url": "https://blog.checkpoint.com/exposure-management/check-point-exposure-management-adds-post-quantum-readiness-scanning/",
+    "description": "Organizations accelerating their move to post-quantum cryptography need to identify which services require changes. For internet-facing applications, that means checking more than whether a connection is encrypted. Security teams need to understand the key exchange a service supports and whether its certificate chain faces an upcoming trust restriction. Check Point Exposure Management’s new Post-Quantum Readiness capability scans monitored domains and subdomains for these conditions. A dedicated dashboard lists the affected services, their technical details, and finding status, helping teams identify where upgrades require follow-up. Why the assessment is needed now The NSA’s December 2 advisory calls on owners, operators, and […]The postCheck Point Exposure Management Adds Post-Quantum Readiness Scanningappeared first onCheck Point Blog.",
+    "source_name": "Check Point Blog",
+    "source_url": "https://blog.checkpoint.com",
+    "category": "cyber",
+    "published": "2026-12-08T13:00:28+00:00",
+    "fetched_at": "2026-12-08T15:21:45.583100+00:00",
+    "sources": [
+      {
+        "name": "Check Point Blog",
+        "url": "https://blog.checkpoint.com/exposure-management/check-point-exposure-management-adds-post-quantum-readiness-scanning/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Check Point Exposure Management Adds Post-Quantum Readiness Scanning",
+    "summary_he": "Organizations accelerating their move to post-quantum cryptography need to identify which services require changes. For internet-facing applications, that means checking more than whether a connection is encrypted. Security teams need to understand the key exchange a service supports and whether its certificate chain faces an upcoming trust restriction. Check Point Exposure Management’s new Post-Quantum Readiness capability scans monitored domains and subdomains for these conditions. A dedicated dashboard lists the affected services, their technical details, and finding status, helping teams identify where upgrades require follow-up. Why the assessment is needed now The NSA’s December 2 advisory calls on owners, operators, and […]The postCheck Point Exposure Management Adds Post-Quantum Readiness Scanningappeared first onCheck Point Blog.",
+    "details_he": ""
+  },
+  {
+    "id": "55b0dfd3f4162103",
+    "title_original": "November 2026 Cyber Threat Landscape: Record Ransomware, Rising GenAI Risk and n0n Taking the Top Spot",
+    "url": "https://blog.checkpoint.com/security/november-2026-cyber-threat-landscape-record-ransomware-rising-genai-risk-and-n0n-taking-the-top-spot/",
+    "description": "Key takeaways Organizations experienced 2,332 weekly cyber attacks on average in November, down 9% month over month but up 16% year over year. Education remained the most targeted sector, averaging 5,599 weekly attacks per organization, a 20% year-over-year increase. Africa faced the highest volume at 3,801 weekly attacks per organization and also recorded the sharpest regional rise, at 41% year over year. One in every 31 enterprise GenAI prompts posed a high risk of sensitive data leakage, affecting 86% of organizations that regularly use GenAI tools. One in every 135 emails was classified as phishing, down from 1 in 128 […]The postNovember 2026 Cyber Threat Landscape: Record Ransomware, Rising GenAI Risk and n0n Taking the Top Spotappeared first onCheck Point Blog.",
+    "source_name": "Check Point Blog",
+    "source_url": "https://blog.checkpoint.com",
+    "category": "cyber",
+    "published": "2026-12-08T13:00:20+00:00",
+    "fetched_at": "2026-12-08T15:21:45.583100+00:00",
+    "sources": [
+      {
+        "name": "Check Point Blog",
+        "url": "https://blog.checkpoint.com/security/november-2026-cyber-threat-landscape-record-ransomware-rising-genai-risk-and-n0n-taking-the-top-spot/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "November 2026 Cyber Threat Landscape: Record Ransomware, Rising GenAI Risk and n0n Taking the Top Spot",
+    "summary_he": "Key takeaways Organizations experienced 2,332 weekly cyber attacks on average in November, down 9% month over month but up 16% year over year. Education remained the most targeted sector, averaging 5,599 weekly attacks per organization, a 20% year-over-year increase. Africa faced the highest volume at 3,801 weekly attacks per organization and also recorded the sharpest regional rise, at 41% year over year. One in every 31 enterprise GenAI prompts posed a high risk of sensitive data leakage, affecting 86% of organizations that regularly use GenAI tools. One in every 135 emails was classified as phishing, down from 1 in 128 […]The postNovember 2026 Cyber Threat Landscape: Record Ransomware, Rising GenAI Risk and n0n Taking the Top Spotappeared first onCheck Point Blog.",
+    "details_he": ""
+  },
+  {
+    "id": "769e800c98a9eda9",
+    "title_original": "Kaspersky Security Bulletin 2026. Statistics",
+    "url": "https://securelist.com/kaspersky-security-bulletin-2026-statistics/122209/",
+    "description": "Kaspersky Security Bulletin 2026 contains global and regional statistics on malware and potentially unwanted software for the period from November 2025 to October 2026.",
+    "source_name": "Kaspersky Securelist",
+    "source_url": "https://securelist.com",
+    "category": "cyber",
+    "published": "2026-12-08T07:05:39+00:00",
+    "fetched_at": "2026-12-08T15:21:39.784769+00:00",
+    "sources": [
+      {
+        "name": "Kaspersky Securelist",
+        "url": "https://securelist.com/kaspersky-security-bulletin-2026-statistics/122209/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Kaspersky Security Bulletin 2026. Statistics",
+    "summary_he": "Kaspersky Security Bulletin 2026 contains global and regional statistics on malware and potentially unwanted software for the period from November 2025 to October 2026.",
+    "details_he": ""
+  },
+  {
+    "id": "43ce55944e578550",
+    "title_original": "Cato AI Gateway controls and secures AI apps and agents from one place",
+    "url": "https://www.catonetworks.com/blog/cato-ai-gateway-controls-and-secures-ai-apps-and-agents-from-one-place/",
+    "description": "AI used to be a chat app employees opened in a browser tab. Today, teams also build AI into their own apps and agents, from a support assistant that answers customer questions to an agent that reconciles invoices overnight. In many organizations, each of those apps calls its model provider directly, with its own API...The postCato AI Gateway controls and secures AI apps and agents from one placeappeared first onCato Networks.",
+    "source_name": "Cato Networks Blog",
+    "source_url": "https://www.catonetworks.com/blog",
+    "category": "cyber",
+    "published": "2026-12-08T03:35:00+00:00",
+    "fetched_at": "2026-12-08T15:21:42.684873+00:00",
+    "sources": [
+      {
+        "name": "Cato Networks Blog",
+        "url": "https://www.catonetworks.com/blog/cato-ai-gateway-controls-and-secures-ai-apps-and-agents-from-one-place/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Cato AI Gateway controls and secures AI apps and agents from one place",
+    "summary_he": "AI used to be a chat app employees opened in a browser tab. Today, teams also build AI into their own apps and agents, from a support assistant that answers customer questions to an agent that reconciles invoices overnight. In many organizations, each of those apps calls its model provider directly, with its own API...The postCato AI Gateway controls and secures AI apps and agents from one placeappeared first onCato Networks.",
+    "details_he": ""
+  }
+]
