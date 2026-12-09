@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T15:21:51.145155+00:00",
+  "timestamp": "2026-12-09T17:47:04.898341+00:00",
   "errors": [
     {
       "title": "Read moreTry Claude",
@@ -32,31 +32,31 @@
       "has_details": false
     },
     {
-      "title": "What Autonomous Offensive Testing Reveals About Modern Cloud Exploitability",
+      "title": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
     },
     {
-      "title": "Check Point Exposure Management Adds Post-Quantum Readiness Scanning",
+      "title": "Introducing Wiz Vulnerability Intel Exchange, powered by OpenVEX",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
     },
     {
-      "title": "November 2026 Cyber Threat Landscape: Record Ransomware, Rising GenAI Risk and n",
+      "title": "Caspian Raven Targets Energy and Defense Across the Caucasus",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
     },
     {
-      "title": "Kaspersky Security Bulletin 2026. Statistics",
+      "title": "What 2026 Gartner Email Security Critical Capabilities Means for Your Shortlist",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
     },
     {
-      "title": "Cato AI Gateway controls and secures AI apps and agents from one place",
+      "title": "Caspian Raven: Cyber Espionage Targets Central Asia’s Energy and Defense Sectors",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
@@ -66,6 +66,6 @@
   "api_test_detail": "model=llama-3.1-8b-instant, error=NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
   "success": 0,
   "fallback": 10,
-  "total_scanned": 96,
+  "total_scanned": 115,
   "selected": 10
 }
