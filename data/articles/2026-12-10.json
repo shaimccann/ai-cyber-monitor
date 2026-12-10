@@ -1,0 +1,216 @@
+[
+  {
+    "id": "094e5769bb6f68ab",
+    "title_original": "Read moreTry Claude",
+    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-10T19:27:28.730178+00:00",
+    "fetched_at": "2026-12-10T19:27:28.730178+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Read moreTry Claude",
+    "summary_he": "Read moreTry Claude",
+    "details_he": ""
+  },
+  {
+    "id": "34b0c1f373c15861",
+    "title_original": "Try Claude",
+    "url": "https://claude.ai/",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-10T19:27:28.730178+00:00",
+    "fetched_at": "2026-12-10T19:27:28.730178+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://claude.ai/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Try Claude",
+    "summary_he": "Try Claude",
+    "details_he": ""
+  },
+  {
+    "id": "98c41713e7ea4ac4",
+    "title_original": "Announcements",
+    "url": "https://www.anthropic.com/news/announcements",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-10T19:27:28.730178+00:00",
+    "fetched_at": "2026-12-10T19:27:28.730178+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/announcements"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Announcements",
+    "summary_he": "Announcements",
+    "details_he": ""
+  },
+  {
+    "id": "46b34ee816f0809b",
+    "title_original": "Model DetailsFableMythos",
+    "url": "https://www.anthropic.com/claude/fable",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-10T19:27:28.730178+00:00",
+    "fetched_at": "2026-12-10T19:27:28.730178+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/fable"
+      },
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/mythos"
+      }
+    ],
+    "duplicate_count": 2,
+    "title_he": "Model DetailsFableMythos",
+    "summary_he": "Model DetailsFableMythos",
+    "details_he": ""
+  },
+  {
+    "id": "30bdc6cf0168e0d7",
+    "title_original": "System CardView",
+    "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-10T19:27:28.730178+00:00",
+    "fetched_at": "2026-12-10T19:27:28.730178+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "System CardView",
+    "summary_he": "System CardView",
+    "details_he": ""
+  },
+  {
+    "id": "1746a6cfed36f7ba",
+    "title_original": "What Post-Quantum Cryptography Reveals About Cato’s Architecture",
+    "url": "https://www.catonetworks.com/blog/what-post-quantum-cryptography-reveals-about-catos-architecture/",
+    "description": "AI is compressing the time between a technological innovation and the moment enterprises have to respond. Security requirements can change faster than the hardware refresh and patch cycles that govern much of enterprise infrastructure. A change to a foundational security standard can require new capabilities across an entire network, including on equipment that was purchased...The postWhat Post-Quantum Cryptography Reveals About Cato’s Architectureappeared first onCato Networks.",
+    "source_name": "Cato Networks Blog",
+    "source_url": "https://www.catonetworks.com/blog",
+    "category": "cyber",
+    "published": "2026-12-10T18:42:26+00:00",
+    "fetched_at": "2026-12-10T19:27:40.345109+00:00",
+    "sources": [
+      {
+        "name": "Cato Networks Blog",
+        "url": "https://www.catonetworks.com/blog/what-post-quantum-cryptography-reveals-about-catos-architecture/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "What Post-Quantum Cryptography Reveals About Cato’s Architecture",
+    "summary_he": "AI is compressing the time between a technological innovation and the moment enterprises have to respond. Security requirements can change faster than the hardware refresh and patch cycles that govern much of enterprise infrastructure. A change to a foundational security standard can require new capabilities across an entire network, including on equipment that was purchased...The postWhat Post-Quantum Cryptography Reveals About Cato’s Architectureappeared first onCato Networks.",
+    "details_he": ""
+  },
+  {
+    "id": "24a2920ecfab2c80",
+    "title_original": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
+    "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+    "description": "Analysis of CVE-2026-142748 (NemesIIS), a critical unauthenticated RCE flaw in Microsoft IIS .NET Framework. Read the analysis and patching guidance.The postNemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploitedappeared first onUnit 42.",
+    "source_name": "Palo Alto Unit 42",
+    "source_url": "https://unit42.paloaltonetworks.com",
+    "category": "cyber",
+    "published": "2026-12-10T18:07:29+00:00",
+    "fetched_at": "2026-12-10T19:27:36.874400+00:00",
+    "sources": [
+      {
+        "name": "Palo Alto Unit 42",
+        "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
+    "summary_he": "Analysis of CVE-2026-142748 (NemesIIS), a critical unauthenticated RCE flaw in Microsoft IIS .NET Framework. Read the analysis and patching guidance.The postNemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploitedappeared first onUnit 42.",
+    "details_he": ""
+  },
+  {
+    "id": "1aa7282118000267",
+    "title_original": "NemesIIS: one request, three compatibility defaults",
+    "url": "https://pentera.io/blog/nemesiis-one-request-three-compatibility-defaults/",
+    "description": "On 8 December 2026, Microsoft’s Patch Tuesday fixed CVE-2026-142748, a code injection bug in the part of .NET Framework that compiles ASP.NET pages. Searchlight Cyber, whose researcher Adam Kues found it, calls it NemesIIS: one unauthenticated HTTP request to a stock IIS server with ASP.NET enabled, and the server compiles and runs the attacker’s code. […]The postNemesIIS: one request, three compatibility defaultsappeared first onPentera.",
+    "source_name": "Pentera Blog",
+    "source_url": "https://pentera.io/blog",
+    "category": "cyber",
+    "published": "2026-12-10T15:59:55+00:00",
+    "fetched_at": "2026-12-10T19:27:40.144649+00:00",
+    "sources": [
+      {
+        "name": "Pentera Blog",
+        "url": "https://pentera.io/blog/nemesiis-one-request-three-compatibility-defaults/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "NemesIIS: one request, three compatibility defaults",
+    "summary_he": "On 8 December 2026, Microsoft’s Patch Tuesday fixed CVE-2026-142748, a code injection bug in the part of .NET Framework that compiles ASP.NET pages. Searchlight Cyber, whose researcher Adam Kues found it, calls it NemesIIS: one unauthenticated HTTP request to a stock IIS server with ASP.NET enabled, and the server compiles and runs the attacker’s code. […]The postNemesIIS: one request, three compatibility defaultsappeared first onPentera.",
+    "details_he": ""
+  },
+  {
+    "id": "d37a203a8e3994b0",
+    "title_original": "Cybersecurity 2027 | The Year Ahead in Agents, Trust and Resilience",
+    "url": "https://www.sentinelone.com/blog/cybersecurity-2027-the-year-ahead-in-agents-trust-and-resilience/",
+    "description": "SentinelLABS predicts what 2027 holds for cybersecurity, from agentic intrusions and hijacked AI agents to contested attribution and stalled recoveries.",
+    "source_name": "SentinelOne Labs",
+    "source_url": "https://www.sentinelone.com",
+    "category": "cyber",
+    "published": "2026-12-10T15:37:56+00:00",
+    "fetched_at": "2026-12-10T19:27:38.229695+00:00",
+    "sources": [
+      {
+        "name": "SentinelOne Labs",
+        "url": "https://www.sentinelone.com/blog/cybersecurity-2027-the-year-ahead-in-agents-trust-and-resilience/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Cybersecurity 2027 | The Year Ahead in Agents, Trust and Resilience",
+    "summary_he": "SentinelLABS predicts what 2027 holds for cybersecurity, from agentic intrusions and hijacked AI agents to contested attribution and stalled recoveries.",
+    "details_he": ""
+  },
+  {
+    "id": "e3b4e02496e7abf1",
+    "title_original": "Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)",
+    "url": "https://securelist.com/tr/cve-2026-142748-nemesiis/122238/",
+    "description": "Analysis of the critical NemesIIS RCE vulnerability (CVE-2026-142748, CVSS 9.8) in .NET Framework-based ASP.NET: affected IIS and Windows Server versions, attack mechanics, and detection methods.",
+    "source_name": "Kaspersky Securelist",
+    "source_url": "https://securelist.com",
+    "category": "cyber",
+    "published": "2026-12-10T14:00:31+00:00",
+    "fetched_at": "2026-12-10T19:27:36.940292+00:00",
+    "sources": [
+      {
+        "name": "Kaspersky Securelist",
+        "url": "https://securelist.com/tr/cve-2026-142748-nemesiis/122238/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)",
+    "summary_he": "Analysis of the critical NemesIIS RCE vulnerability (CVE-2026-142748, CVSS 9.8) in .NET Framework-based ASP.NET: affected IIS and Windows Server versions, attack mechanics, and detection methods.",
+    "details_he": ""
+  }
+]
