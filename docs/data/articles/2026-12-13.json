@@ -1,0 +1,153 @@
+[
+  {
+    "id": "d253006038aff00e",
+    "title_original": "Learn more",
+    "url": "https://www.anthropic.com/podcast",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-13T18:57:30.094842+00:00",
+    "fetched_at": "2026-12-13T18:57:30.094842+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/podcast"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Learn more",
+    "summary_he": "Learn more",
+    "details_he": ""
+  },
+  {
+    "id": "a4085e1cad5e57f1",
+    "title_original": "Announcements",
+    "url": "https://www.anthropic.com/news/announcements",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-13T18:57:30.094842+00:00",
+    "fetched_at": "2026-12-13T18:57:30.094842+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/announcements"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Announcements",
+    "summary_he": "Announcements",
+    "details_he": ""
+  },
+  {
+    "id": "f8fb7bfaa14a4cc7",
+    "title_original": "Introducing Fable 5.2 and Mythos 5.2",
+    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-13T18:57:30.094842+00:00",
+    "fetched_at": "2026-12-13T18:57:30.094842+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Introducing Fable 5.2 and Mythos 5.2",
+    "summary_he": "Introducing Fable 5.2 and Mythos 5.2",
+    "details_he": ""
+  },
+  {
+    "id": "074d2ae5bd24046a",
+    "title_original": "Model DetailsFableMythos",
+    "url": "https://www.anthropic.com/claude/fable",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-13T18:57:30.094842+00:00",
+    "fetched_at": "2026-12-13T18:57:30.094842+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/fable"
+      },
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/mythos"
+      }
+    ],
+    "duplicate_count": 2,
+    "title_he": "Model DetailsFableMythos",
+    "summary_he": "Model DetailsFableMythos",
+    "details_he": ""
+  },
+  {
+    "id": "08f478d6da1a96ab",
+    "title_original": "System CardView",
+    "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-13T18:57:30.094842+00:00",
+    "fetched_at": "2026-12-13T18:57:30.094842+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "System CardView",
+    "summary_he": "System CardView",
+    "details_he": ""
+  },
+  {
+    "id": "b1aa797248963310",
+    "title_original": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+    "url": "https://isc.sans.edu/diary/rss/33618",
+    "description": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before they reach production systems.",
+    "source_name": "SANS ISC",
+    "source_url": "https://isc.sans.edu",
+    "category": "cyber",
+    "published": "2026-12-13T15:02:32+00:00",
+    "fetched_at": "2026-12-13T18:57:33.299704+00:00",
+    "sources": [
+      {
+        "name": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33618"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+    "summary_he": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before they reach production systems.",
+    "details_he": ""
+  },
+  {
+    "id": "6e146a3e80a86035",
+    "title_original": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+    "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+    "description": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target  Tibetan organizations with an aim to deliver the Sliver implant.\n\nThe targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
+    "source_name": "The Hacker News",
+    "source_url": "https://thehackernews.com",
+    "category": "cyber",
+    "published": "2026-12-13T11:44:43+05:30",
+    "fetched_at": "2026-12-13T18:57:31.842172+00:00",
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+    "summary_he": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target  Tibetan organizations with an aim to deliver the Sliver implant.\n\nThe targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
+    "details_he": ""
+  }
+]
