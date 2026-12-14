@@ -1,0 +1,216 @@
+[
+  {
+    "id": "6bf16dce97e4d373",
+    "title_original": "Learn more",
+    "url": "https://www.anthropic.com/podcast",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-14T20:39:22.580667+00:00",
+    "fetched_at": "2026-12-14T20:39:22.580667+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/podcast"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Learn more",
+    "summary_he": "Learn more",
+    "details_he": ""
+  },
+  {
+    "id": "1d62f48d6479d9d7",
+    "title_original": "Announcements",
+    "url": "https://www.anthropic.com/news/announcements",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-14T20:39:22.580667+00:00",
+    "fetched_at": "2026-12-14T20:39:22.580667+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/announcements"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Announcements",
+    "summary_he": "Announcements",
+    "details_he": ""
+  },
+  {
+    "id": "d0a437f21bb0e513",
+    "title_original": "Introducing Fable 5.2 and Mythos 5.2",
+    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-14T20:39:22.580667+00:00",
+    "fetched_at": "2026-12-14T20:39:22.580667+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Introducing Fable 5.2 and Mythos 5.2",
+    "summary_he": "Introducing Fable 5.2 and Mythos 5.2",
+    "details_he": ""
+  },
+  {
+    "id": "4857a554a9765e91",
+    "title_original": "Model DetailsFableMythos",
+    "url": "https://www.anthropic.com/claude/fable",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-14T20:39:22.580667+00:00",
+    "fetched_at": "2026-12-14T20:39:22.580667+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/fable"
+      },
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/mythos"
+      }
+    ],
+    "duplicate_count": 2,
+    "title_he": "Model DetailsFableMythos",
+    "summary_he": "Model DetailsFableMythos",
+    "details_he": ""
+  },
+  {
+    "id": "6c39e299fd901b51",
+    "title_original": "System CardView",
+    "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-14T20:39:22.580667+00:00",
+    "fetched_at": "2026-12-14T20:39:22.580667+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "System CardView",
+    "summary_he": "System CardView",
+    "details_he": ""
+  },
+  {
+    "id": "086e130fa84fa71a",
+    "title_original": "ZeroDay.Cloud 2026 Results: $810,000 Awarded Across 12 Confirmed Zero-Days",
+    "url": "https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results",
+    "description": "At the competition hosted by Wiz Research at Black Hat Europe, researchers from around the globe exploited open-source software that underpins cloud and AI infrastructure",
+    "source_name": "Wiz Blog",
+    "source_url": "https://www.wiz.io/blog",
+    "category": "cyber",
+    "published": "2026-12-14T18:17:37+00:00",
+    "fetched_at": "2026-12-14T20:39:31.434310+00:00",
+    "sources": [
+      {
+        "name": "Wiz Blog",
+        "url": "https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "ZeroDay.Cloud 2026 Results: $810,000 Awarded Across 12 Confirmed Zero-Days",
+    "summary_he": "At the competition hosted by Wiz Research at Black Hat Europe, researchers from around the globe exploited open-source software that underpins cloud and AI infrastructure",
+    "details_he": ""
+  },
+  {
+    "id": "f7afbd0e9b898faa",
+    "title_original": "14th December– Threat Intelligence Report",
+    "url": "https://research.checkpoint.com/2026/14th-december-threat-intelligence-report/",
+    "description": "For the latest discoveries in cyber research for the week of 14th December, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES Attackers targeted Greek state IT infrastructure supporting online tax services and hundreds of government applications, prompting security measures across public systems. The government was forced to shut down its online services for […]The post14th December– Threat Intelligence Reportappeared first onCheck Point Research.",
+    "source_name": "Check Point Research",
+    "source_url": "https://research.checkpoint.com",
+    "category": "cyber",
+    "published": "2026-12-14T15:52:09+00:00",
+    "fetched_at": "2026-12-14T20:39:30.841063+00:00",
+    "sources": [
+      {
+        "name": "Check Point Research",
+        "url": "https://research.checkpoint.com/2026/14th-december-threat-intelligence-report/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "14th December– Threat Intelligence Report",
+    "summary_he": "For the latest discoveries in cyber research for the week of 14th December, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES Attackers targeted Greek state IT infrastructure supporting online tax services and hundreds of government applications, prompting security measures across public systems. The government was forced to shut down its online services for […]The post14th December– Threat Intelligence Reportappeared first onCheck Point Research.",
+    "details_he": ""
+  },
+  {
+    "id": "55c585eed4c12321",
+    "title_original": "Check Point’s Cybersecurity Predictions 2027: Security at Machine Speed and the Ten Shifts CISOs and Boards Must Prepare For",
+    "url": "https://blog.checkpoint.com/security/check-points-cybersecurity-predictions-2027-security-at-machine-speed-and-the-ten-shifts-cisos-and-boards-must-prepare-for/",
+    "description": "In 2027, AI will push cybersecurity to machine speed. Vulnerabilities will be found and exploited faster than human teams can patch them, AI agents will become the most powerful and least governed workforce inside the enterprise, and organizations will have to prove to boards and regulators that they are in control. That is the central message of Check Point’s Cybersecurity Predictions 2027, drawn from insights shared by our executives, security architects and Check Point Research teams around the world. The full report, Check Point Cybersecurity Predictions 2027, sets out ten predictions, a timeline of the events that shaped them and […]The postCheck Point’s Cybersecurity Predictions 2027: Security at Machine Speed and the Ten Shifts CISOs and Boards Must Prepare Forappeared first onCheck Point Blog.",
+    "source_name": "Check Point Blog",
+    "source_url": "https://blog.checkpoint.com",
+    "category": "cyber",
+    "published": "2026-12-14T13:00:06+00:00",
+    "fetched_at": "2026-12-14T20:39:36.370694+00:00",
+    "sources": [
+      {
+        "name": "Check Point Blog",
+        "url": "https://blog.checkpoint.com/security/check-points-cybersecurity-predictions-2027-security-at-machine-speed-and-the-ten-shifts-cisos-and-boards-must-prepare-for/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Check Point’s Cybersecurity Predictions 2027: Security at Machine Speed and the Ten Shifts CISOs and Boards Must Prepare For",
+    "summary_he": "In 2027, AI will push cybersecurity to machine speed. Vulnerabilities will be found and exploited faster than human teams can patch them, AI agents will become the most powerful and least governed workforce inside the enterprise, and organizations will have to prove to boards and regulators that they are in control. That is the central message of Check Point’s Cybersecurity Predictions 2027, drawn from insights shared by our executives, security architects and Check Point Research teams around the world. The full report, Check Point Cybersecurity Predictions 2027, sets out ten predictions, a timeline of the events that shaped them and […]The postCheck Point’s Cybersecurity Predictions 2027: Security at Machine Speed and the Ten Shifts CISOs and Boards Must Prepare Forappeared first onCheck Point Blog.",
+    "details_he": ""
+  },
+  {
+    "id": "10ee689bbff7e48c",
+    "title_original": "The cloud’s External layer: how pentesters cross the first trust boundary",
+    "url": "https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/",
+    "description": "A look at attack vectors against the cloud's External layer: OpenStack vulnerabilities, SSRF via AI connectors, IDOR in cloud APIs, and escaping from containers into provider resources.",
+    "source_name": "Kaspersky Securelist",
+    "source_url": "https://securelist.com",
+    "category": "cyber",
+    "published": "2026-12-14T10:00:49+00:00",
+    "fetched_at": "2026-12-14T20:39:28.494935+00:00",
+    "sources": [
+      {
+        "name": "Kaspersky Securelist",
+        "url": "https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "The cloud’s External layer: how pentesters cross the first trust boundary",
+    "summary_he": "A look at attack vectors against the cloud's External layer: OpenStack vulnerabilities, SSRF via AI connectors, IDOR in cloud APIs, and escaping from containers into provider resources.",
+    "details_he": ""
+  },
+  {
+    "id": "728b2dd623d430b8",
+    "title_original": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+    "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+    "description": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes.\n\nThe campaign, which started in October 2026, has been codenamed SoftSeal by Guardio. The activity is estimated to have sent tens of millions of fully",
+    "source_name": "The Hacker News",
+    "source_url": "https://thehackernews.com",
+    "category": "cyber",
+    "published": "2026-12-14T22:31:55+05:30",
+    "fetched_at": "2026-12-14T20:39:24.639779+00:00",
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+    "summary_he": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes.\n\nThe campaign, which started in October 2026, has been codenamed SoftSeal by Guardio. The activity is estimated to have sent tens of millions of fully",
+    "details_he": ""
+  }
+]

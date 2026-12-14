@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-13T18:57:49.074449+00:00",
+  "timestamp": "2026-12-14T20:39:47.677537+00:00",
   "errors": [
     {
       "title": "Learn more",
@@ -32,13 +32,31 @@
       "has_details": false
     },
     {
-      "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+      "title": "ZeroDay.Cloud 2026 Results: $810,000 Awarded Across 12 Confirmed Zero-Days",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
     },
     {
-      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Tar",
+      "title": "14th December– Threat Intelligence Report",
+      "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
+      "summary_preview": "",
+      "has_details": false
+    },
+    {
+      "title": "Check Point’s Cybersecurity Predictions 2027: Security at Machine Speed and the ",
+      "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
+      "summary_preview": "",
+      "has_details": false
+    },
+    {
+      "title": "The cloud’s External layer: how pentesters cross the first trust boundary",
+      "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
+      "summary_preview": "",
+      "has_details": false
+    },
+    {
+      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authenti",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
@@ -47,7 +65,7 @@
   "api_test": "FAILED",
   "api_test_detail": "model=llama-3.1-8b-instant, error=NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
   "success": 0,
-  "fallback": 7,
-  "total_scanned": 26,
-  "selected": 7
+  "fallback": 10,
+  "total_scanned": 91,
+  "selected": 10
 }
