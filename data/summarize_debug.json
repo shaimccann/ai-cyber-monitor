@@ -1,6 +1,18 @@
 {
-  "timestamp": "2026-12-16T00:10:58.569761+00:00",
+  "timestamp": "2026-12-16T15:15:42.848536+00:00",
   "errors": [
+    {
+      "title": "Introducing Claude Opus 5.5",
+      "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
+      "summary_preview": "",
+      "has_details": false
+    },
+    {
+      "title": "Model DetailsOpus",
+      "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
+      "summary_preview": "",
+      "has_details": false
+    },
     {
       "title": "Learn more",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
@@ -20,43 +32,31 @@
       "has_details": false
     },
     {
-      "title": "Model DetailsFableMythos",
+      "title": "LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
     },
     {
-      "title": "System CardView",
+      "title": "The Year AI Got the Keys: 2026 in AI Security and Eight Predictions for 2027",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
     },
     {
-      "title": "NemesIIS Aftermath: What Attackers Ran on 6,000 IIS Servers, Seen Without an Age",
+      "title": "What NSPM-19 Means for Securing Federal and Critical Infrastructure",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
     },
     {
-      "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compa",
+      "title": "What’s new with Workflows: Governed AI Remediation, Deeper Context, and Full Run",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
     },
     {
-      "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-      "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
-      "summary_preview": "",
-      "has_details": false
-    },
-    {
-      "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
-      "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
-      "summary_preview": "",
-      "has_details": false
-    },
-    {
-      "title": "CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture",
+      "title": "Break the Identity Chain: Stop AI-Powered Attacks That Move Across People, Workl",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
@@ -66,6 +66,6 @@
   "api_test_detail": "model=llama-3.1-8b-instant, error=NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
   "success": 0,
   "fallback": 10,
-  "total_scanned": 114,
+  "total_scanned": 106,
   "selected": 10
 }

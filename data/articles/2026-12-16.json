@@ -1,5 +1,47 @@
 [
   {
+    "id": "e5a786ea6c04975f",
+    "title_original": "Introducing Claude Opus 5.5",
+    "url": "https://www.anthropic.com/claude-opus-5-5",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-16T15:15:15.178970+00:00",
+    "fetched_at": "2026-12-16T15:15:15.178970+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-opus-5-5"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Introducing Claude Opus 5.5",
+    "summary_he": "Introducing Claude Opus 5.5",
+    "details_he": ""
+  },
+  {
+    "id": "ca1db9cdbf3e9e49",
+    "title_original": "Model DetailsOpus",
+    "url": "https://www.anthropic.com/claude/opus",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-16T15:15:15.178970+00:00",
+    "fetched_at": "2026-12-16T15:15:15.178970+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/opus"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Model DetailsOpus",
+    "summary_he": "Model DetailsOpus",
+    "details_he": ""
+  },
+  {
     "id": "55d3c1ba684f190a",
     "title_original": "Learn more",
     "url": "https://www.anthropic.com/podcast",
@@ -63,154 +105,108 @@
     "details_he": ""
   },
   {
-    "id": "d44312e8ce8ea126",
-    "title_original": "Model DetailsFableMythos",
-    "url": "https://www.anthropic.com/claude/fable",
-    "description": "",
-    "source_name": "Anthropic",
-    "source_url": "https://www.anthropic.com",
-    "category": "ai",
-    "published": "2026-12-16T00:10:36.693435+00:00",
-    "fetched_at": "2026-12-16T00:10:36.693435+00:00",
+    "id": "4f975b7eda28eba8",
+    "title_original": "LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI",
+    "url": "https://www.sentinelone.com/labs/labscon26-replay-cybermaxxing-models-why-flexing-offensive-muscles-teaches-us-how-to-defend-in-the-age-of-ai/",
+    "description": "AI benchmarks measure what models could do at their best. Martin Wendiggensen asks what attacks look like when threat actors pick cheap open-weights AI.",
+    "source_name": "SentinelOne Labs",
+    "source_url": "https://www.sentinelone.com",
+    "category": "cyber",
+    "published": "2026-12-16T14:00:00+00:00",
+    "fetched_at": "2026-12-16T15:15:26.311971+00:00",
     "sources": [
       {
-        "name": "Anthropic",
-        "url": "https://www.anthropic.com/claude/fable"
-      },
-      {
-        "name": "Anthropic",
-        "url": "https://www.anthropic.com/claude/mythos"
-      }
-    ],
-    "duplicate_count": 2,
-    "title_he": "Model DetailsFableMythos",
-    "summary_he": "Model DetailsFableMythos",
-    "details_he": ""
-  },
-  {
-    "id": "f035f1674e2f536e",
-    "title_original": "System CardView",
-    "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card",
-    "description": "",
-    "source_name": "Anthropic",
-    "source_url": "https://www.anthropic.com",
-    "category": "ai",
-    "published": "2026-12-16T00:10:36.693435+00:00",
-    "fetched_at": "2026-12-16T00:10:36.693435+00:00",
-    "sources": [
-      {
-        "name": "Anthropic",
-        "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card"
+        "name": "SentinelOne Labs",
+        "url": "https://www.sentinelone.com/labs/labscon26-replay-cybermaxxing-models-why-flexing-offensive-muscles-teaches-us-how-to-defend-in-the-age-of-ai/"
       }
     ],
     "duplicate_count": 1,
-    "title_he": "System CardView",
-    "summary_he": "System CardView",
+    "title_he": "LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI",
+    "summary_he": "AI benchmarks measure what models could do at their best. Martin Wendiggensen asks what attacks look like when threat actors pick cheap open-weights AI.",
     "details_he": ""
   },
   {
-    "id": "e5bbcf0a1f75e266",
-    "title_original": "NemesIIS Aftermath: What Attackers Ran on 6,000 IIS Servers, Seen Without an Agent",
-    "url": "https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation",
-    "description": "Wiz Research used agentless scanning to find NemesIIS exploitation, and the exact commands attackers executed, across more than 6,000 cloud IIS servers.",
+    "id": "4829bd18e90584ec",
+    "title_original": "The Year AI Got the Keys: 2026 in AI Security and Eight Predictions for 2027",
+    "url": "https://blog.checkpoint.com/ai-security/ai-security-predictions-2027/",
+    "description": "This is our look back at 2026 in AI security and our eight predictions for 2027, written for security leaders planning the year ahead. One thread runs through almost all of it, and that thread is access. In January, most AI at work still waited for a person to type a question. By December, agents were working for hours at a time with employees’ credentials, changing code and production systems as they went. Nearly every security story of the year came back to that access: who handed it over, who took it, and what agents did with it when nobody […]The postThe Year AI Got the Keys: 2026 in AI Security and Eight Predictions for 2027appeared first onCheck Point Blog.",
+    "source_name": "Check Point Blog",
+    "source_url": "https://blog.checkpoint.com",
+    "category": "cyber",
+    "published": "2026-12-16T13:00:47+00:00",
+    "fetched_at": "2026-12-16T15:15:31.087167+00:00",
+    "sources": [
+      {
+        "name": "Check Point Blog",
+        "url": "https://blog.checkpoint.com/ai-security/ai-security-predictions-2027/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "The Year AI Got the Keys: 2026 in AI Security and Eight Predictions for 2027",
+    "summary_he": "This is our look back at 2026 in AI security and our eight predictions for 2027, written for security leaders planning the year ahead. One thread runs through almost all of it, and that thread is access. In January, most AI at work still waited for a person to type a question. By December, agents were working for hours at a time with employees’ credentials, changing code and production systems as they went. Nearly every security story of the year came back to that access: who handed it over, who took it, and what agents did with it when nobody […]The postThe Year AI Got the Keys: 2026 in AI Security and Eight Predictions for 2027appeared first onCheck Point Blog.",
+    "details_he": ""
+  },
+  {
+    "id": "c01b886d721e7e2b",
+    "title_original": "What NSPM-19 Means for Securing Federal and Critical Infrastructure",
+    "url": "https://www.wiz.io/blog/nspm-19-critical-infrastructure-cloud-security-wiz",
+    "description": "NSPM-19 directs federal security and IT leaders to quickly inventory internet exposed systems and remediate risk for high-value systems. Wiz helps automate resource discovery and prioritize true risk through system context.",
     "source_name": "Wiz Blog",
     "source_url": "https://www.wiz.io/blog",
     "category": "cyber",
-    "published": "2026-12-15T20:19:30+00:00",
-    "fetched_at": "2026-12-16T00:10:45.401599+00:00",
+    "published": "2026-12-16T13:00:00+00:00",
+    "fetched_at": "2026-12-16T15:15:26.603998+00:00",
     "sources": [
       {
         "name": "Wiz Blog",
-        "url": "https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation"
+        "url": "https://www.wiz.io/blog/nspm-19-critical-infrastructure-cloud-security-wiz"
       }
     ],
     "duplicate_count": 1,
-    "title_he": "NemesIIS Aftermath: What Attackers Ran on 6,000 IIS Servers, Seen Without an Agent",
-    "summary_he": "Wiz Research used agentless scanning to find NemesIIS exploitation, and the exact commands attackers executed, across more than 6,000 cloud IIS servers.",
+    "title_he": "What NSPM-19 Means for Securing Federal and Critical Infrastructure",
+    "summary_he": "NSPM-19 directs federal security and IT leaders to quickly inventory internet exposed systems and remediate risk for high-value systems. Wiz helps automate resource discovery and prioritize true risk through system context.",
     "details_he": ""
   },
   {
-    "id": "01ee7d6c7bcfed3e",
-    "title_original": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
-    "description": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM.The postMicrosoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026appeared first onMicrosoft Security Blog.",
-    "source_name": "Microsoft Security",
-    "source_url": "https://www.microsoft.com/en-us/security/blog/",
+    "id": "82c6504d2ad4acb4",
+    "title_original": "What’s new with Workflows: Governed AI Remediation, Deeper Context, and Full Run Visibility",
+    "url": "https://www.wiz.io/blog/wiz-workflows-security-automation",
+    "description": "How new remediation templates, Atlassian MCP context, Action Templates, and end-to-end Run History help security teams match the pace of AI-driven threats and rapid development",
+    "source_name": "Wiz Blog",
+    "source_url": "https://www.wiz.io/blog",
     "category": "cyber",
-    "published": "2026-12-15T19:15:00+00:00",
-    "fetched_at": "2026-12-16T00:10:41.224680+00:00",
+    "published": "2026-12-16T13:00:00+00:00",
+    "fetched_at": "2026-12-16T15:15:26.603998+00:00",
     "sources": [
       {
-        "name": "Microsoft Security",
-        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/"
+        "name": "Wiz Blog",
+        "url": "https://www.wiz.io/blog/wiz-workflows-security-automation"
       }
     ],
     "duplicate_count": 1,
-    "title_he": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
-    "summary_he": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM.The postMicrosoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026appeared first onMicrosoft Security Blog.",
+    "title_he": "What’s new with Workflows: Governed AI Remediation, Deeper Context, and Full Run Visibility",
+    "summary_he": "How new remediation templates, Atlassian MCP context, Action Templates, and end-to-end Run History help security teams match the pace of AI-driven threats and rapid development",
     "details_he": ""
   },
   {
-    "id": "49923e0071eb1b13",
-    "title_original": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-    "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
-    "description": "Our analysis of 16 malicious Open VSX Solidity extensions using Ethereum smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory.The postBlockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2appeared first onUnit 42.",
-    "source_name": "Palo Alto Unit 42",
-    "source_url": "https://unit42.paloaltonetworks.com",
+    "id": "c0a988255f54db05",
+    "title_original": "Break the Identity Chain: Stop AI-Powered Attacks That Move Across People, Workloads, and AI Agents",
+    "url": "https://www.wiz.io/blog/break-the-identity-chain",
+    "description": "Attackers use each credential they steal to get the next one, moving between people, service accounts, and AI agents, and AI is making that faster. Wiz shows teams where those identity paths lead so they can close them before an attacker does, and catch the ones already in use.",
+    "source_name": "Wiz Blog",
+    "source_url": "https://www.wiz.io/blog",
     "category": "cyber",
-    "published": "2026-12-15T15:00:08+00:00",
-    "fetched_at": "2026-12-16T00:10:43.320873+00:00",
+    "published": "2026-12-16T13:00:00+00:00",
+    "fetched_at": "2026-12-16T15:15:26.603998+00:00",
     "sources": [
       {
-        "name": "Palo Alto Unit 42",
-        "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/"
+        "name": "Wiz Blog",
+        "url": "https://www.wiz.io/blog/break-the-identity-chain"
       }
     ],
     "duplicate_count": 1,
-    "title_he": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-    "summary_he": "Our analysis of 16 malicious Open VSX Solidity extensions using Ethereum smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory.The postBlockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2appeared first onUnit 42.",
-    "details_he": ""
-  },
-  {
-    "id": "f6aa8b14bdd41929",
-    "title_original": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
-    "url": "https://securelist.com/tr/valleyrat-targets-belarus/122281/",
-    "description": "We break down a ValleyRAT attack chain targeting a Belarusian organization, possibly the work of the Silver Fox APT group.",
-    "source_name": "Kaspersky Securelist",
-    "source_url": "https://securelist.com",
-    "category": "cyber",
-    "published": "2026-12-15T08:48:06+00:00",
-    "fetched_at": "2026-12-16T00:10:43.461132+00:00",
-    "sources": [
-      {
-        "name": "Kaspersky Securelist",
-        "url": "https://securelist.com/tr/valleyrat-targets-belarus/122281/"
-      }
-    ],
-    "duplicate_count": 1,
-    "title_he": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
-    "summary_he": "We break down a ValleyRAT attack chain targeting a Belarusian organization, possibly the work of the Silver Fox APT group.",
-    "details_he": ""
-  },
-  {
-    "id": "09e32ab9cc2d9474",
-    "title_original": "CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture",
-    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/",
-    "description": "",
-    "source_name": "CrowdStrike Blog",
-    "source_url": "https://www.crowdstrike.com/blog/",
-    "category": "cyber",
-    "published": "2026-12-15T00:00:00-06:00",
-    "fetched_at": "2026-12-16T00:10:43.028380+00:00",
-    "sources": [
-      {
-        "name": "CrowdStrike Blog",
-        "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/"
-      }
-    ],
-    "duplicate_count": 1,
-    "title_he": "CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture",
-    "summary_he": "CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture",
+    "title_he": "Break the Identity Chain: Stop AI-Powered Attacks That Move Across People, Workloads, and AI Agents",
+    "summary_he": "Attackers use each credential they steal to get the next one, moving between people, service accounts, and AI agents, and AI is making that faster. Wiz shows teams where those identity paths lead so they can close them before an attacker does, and catch the ones already in use.",
     "details_he": ""
   }
 ]
