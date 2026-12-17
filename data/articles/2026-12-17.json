@@ -1,0 +1,216 @@
+[
+  {
+    "id": "7b0432127fa37628",
+    "title_original": "Learn more",
+    "url": "https://www.anthropic.com/podcast",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-17T10:52:48.535197+00:00",
+    "fetched_at": "2026-12-17T10:52:48.535197+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/podcast"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Learn more",
+    "summary_he": "Learn more",
+    "details_he": ""
+  },
+  {
+    "id": "f8be79beecb53edf",
+    "title_original": "Announcements",
+    "url": "https://www.anthropic.com/news/announcements",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-17T10:52:48.535197+00:00",
+    "fetched_at": "2026-12-17T10:52:48.535197+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/announcements"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Announcements",
+    "summary_he": "Announcements",
+    "details_he": ""
+  },
+  {
+    "id": "f31335392c937503",
+    "title_original": "Introducing Fable 5.2 and Mythos 5.2",
+    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-17T10:52:48.535197+00:00",
+    "fetched_at": "2026-12-17T10:52:48.535197+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Introducing Fable 5.2 and Mythos 5.2",
+    "summary_he": "Introducing Fable 5.2 and Mythos 5.2",
+    "details_he": ""
+  },
+  {
+    "id": "1bc724377968cac5",
+    "title_original": "Model DetailsFableMythos",
+    "url": "https://www.anthropic.com/claude/fable",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-17T10:52:48.535197+00:00",
+    "fetched_at": "2026-12-17T10:52:48.535197+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/fable"
+      },
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/mythos"
+      }
+    ],
+    "duplicate_count": 2,
+    "title_he": "Model DetailsFableMythos",
+    "summary_he": "Model DetailsFableMythos",
+    "details_he": ""
+  },
+  {
+    "id": "dc1b12d77db1e287",
+    "title_original": "System CardView",
+    "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-17T10:52:48.535197+00:00",
+    "fetched_at": "2026-12-17T10:52:48.535197+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "System CardView",
+    "summary_he": "System CardView",
+    "details_he": ""
+  },
+  {
+    "id": "e52f9eeb9f5063be",
+    "title_original": "ARTEX Inside the Enterprise | Less Than the Hype, a Preview of What’s Coming",
+    "url": "https://www.sentinelone.com/blog/artex-inside-the-enterprise-less-than-the-hype-a-preview-of-whats-coming/",
+    "description": "Learn how SentinelOne and Incalmo's 168-run test of ARTEX revealed that raw AI models beat the loud, costly framework and why model capability is the risk.",
+    "source_name": "SentinelOne Labs",
+    "source_url": "https://www.sentinelone.com",
+    "category": "cyber",
+    "published": "2026-12-17T08:06:00+00:00",
+    "fetched_at": "2026-12-17T10:52:56.657481+00:00",
+    "sources": [
+      {
+        "name": "SentinelOne Labs",
+        "url": "https://www.sentinelone.com/blog/artex-inside-the-enterprise-less-than-the-hype-a-preview-of-whats-coming/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "ARTEX Inside the Enterprise | Less Than the Hype, a Preview of What’s Coming",
+    "summary_he": "Learn how SentinelOne and Incalmo's 168-run test of ARTEX revealed that raw AI models beat the loud, costly framework and why model capability is the risk.",
+    "details_he": ""
+  },
+  {
+    "id": "6013b1f4fae7f8db",
+    "title_original": "SentinelOne Partners with CMU CyLab to Bring Cyber Autonomy to Modern Defenses",
+    "url": "https://www.sentinelone.com/blog/sentinelone-partners-with-cmu-cylab-to-bring-cyber-autonomy-to-modern-defenses/",
+    "description": "Read how SentinelOne and CMU CyLab's Cyber Autonomy Initiative is advancing autonomous cyber defense through realistic testing and human-AI collaboration.",
+    "source_name": "SentinelOne Labs",
+    "source_url": "https://www.sentinelone.com",
+    "category": "cyber",
+    "published": "2026-12-17T08:05:00+00:00",
+    "fetched_at": "2026-12-17T10:52:56.657481+00:00",
+    "sources": [
+      {
+        "name": "SentinelOne Labs",
+        "url": "https://www.sentinelone.com/blog/sentinelone-partners-with-cmu-cylab-to-bring-cyber-autonomy-to-modern-defenses/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "SentinelOne Partners with CMU CyLab to Bring Cyber Autonomy to Modern Defenses",
+    "summary_he": "Read how SentinelOne and CMU CyLab's Cyber Autonomy Initiative is advancing autonomous cyber defense through realistic testing and human-AI collaboration.",
+    "details_he": ""
+  },
+  {
+    "id": "becc153bfb793f1e",
+    "title_original": "The Phish That Passed Every Check: What SoftSeal Means For Your Security Strategy",
+    "url": "https://blog.checkpoint.com/email-security/the-phish-that-passed-every-check-what-softseal-means-for-your-security-strategy/",
+    "description": "Authenticated phishing that passed SPF, DMARC and ARC shows why a passing check is not proof of trust. For years, security teams have taught users and systems to trust email that passes authentication. In December 2026, Guardio disclosed SoftSeal, a campaign that turned that assumption upside down. Starting in October 2026, attackers used a malicious Microsoft 365 tenant to send an estimated tens of millions of forged emails that impersonated more than 100 brands, including GitHub, Cisco, Accenture, Hilton, American Airlines and UBS, and passed SPF, DMARC and ARC checks. What happened According to Guardio’s research, as reported by The […]The postThe Phish That Passed Every Check: What SoftSeal Means For Your Security Strategyappeared first onCheck Point Blog.",
+    "source_name": "Check Point Blog",
+    "source_url": "https://blog.checkpoint.com",
+    "category": "cyber",
+    "published": "2026-12-16T23:31:30+00:00",
+    "fetched_at": "2026-12-17T10:53:00.871853+00:00",
+    "sources": [
+      {
+        "name": "Check Point Blog",
+        "url": "https://blog.checkpoint.com/email-security/the-phish-that-passed-every-check-what-softseal-means-for-your-security-strategy/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "The Phish That Passed Every Check: What SoftSeal Means For Your Security Strategy",
+    "summary_he": "Authenticated phishing that passed SPF, DMARC and ARC shows why a passing check is not proof of trust. For years, security teams have taught users and systems to trust email that passes authentication. In December 2026, Guardio disclosed SoftSeal, a campaign that turned that assumption upside down. Starting in October 2026, attackers used a malicious Microsoft 365 tenant to send an estimated tens of millions of forged emails that impersonated more than 100 brands, including GitHub, Cisco, Accenture, Hilton, American Airlines and UBS, and passed SPF, DMARC and ARC checks. What happened According to Guardio’s research, as reported by The […]The postThe Phish That Passed Every Check: What SoftSeal Means For Your Security Strategyappeared first onCheck Point Blog.",
+    "details_he": ""
+  },
+  {
+    "id": "0dda6ea32cfc744d",
+    "title_original": "The Future of OAuth Threats",
+    "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+    "description": "Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent.The postThe Future of OAuth Threatsappeared first onUnit 42.",
+    "source_name": "Palo Alto Unit 42",
+    "source_url": "https://unit42.paloaltonetworks.com",
+    "category": "cyber",
+    "published": "2026-12-16T23:00:45+00:00",
+    "fetched_at": "2026-12-17T10:52:55.363213+00:00",
+    "sources": [
+      {
+        "name": "Palo Alto Unit 42",
+        "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "The Future of OAuth Threats",
+    "summary_he": "Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent.The postThe Future of OAuth Threatsappeared first onUnit 42.",
+    "details_he": ""
+  },
+  {
+    "id": "470dbaf4d7ffbaf9",
+    "title_original": "Collaborating with Google DeepMind on Gemini Titanium, a frontier cybersecurity model",
+    "url": "https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz",
+    "description": "How Wiz worked with Google DeepMind to train Gemini Titanium, a frontier cybersecurity model for AI pentesting and cyber defense",
+    "source_name": "Wiz Blog",
+    "source_url": "https://www.wiz.io/blog",
+    "category": "cyber",
+    "published": "2026-12-16T16:00:03+00:00",
+    "fetched_at": "2026-12-17T10:52:57.103627+00:00",
+    "sources": [
+      {
+        "name": "Wiz Blog",
+        "url": "https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Collaborating with Google DeepMind on Gemini Titanium, a frontier cybersecurity model",
+    "summary_he": "How Wiz worked with Google DeepMind to train Gemini Titanium, a frontier cybersecurity model for AI pentesting and cyber defense",
+    "details_he": ""
+  }
+]
