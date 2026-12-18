@@ -1,0 +1,216 @@
+[
+  {
+    "id": "005c78feeb30707d",
+    "title_original": "Learn more",
+    "url": "https://www.anthropic.com/conjectures",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-18T10:26:55.781980+00:00",
+    "fetched_at": "2026-12-18T10:26:55.781980+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/conjectures"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Learn more",
+    "summary_he": "Learn more",
+    "details_he": ""
+  },
+  {
+    "id": "badc07c242e3f963",
+    "title_original": "Announcements",
+    "url": "https://www.anthropic.com/news/announcements",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-18T10:26:55.781980+00:00",
+    "fetched_at": "2026-12-18T10:26:55.781980+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/announcements"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Announcements",
+    "summary_he": "Announcements",
+    "details_he": ""
+  },
+  {
+    "id": "a24fb08eee072d8c",
+    "title_original": "Introducing Fable 5.2 and Mythos 5.2",
+    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-18T10:26:55.781980+00:00",
+    "fetched_at": "2026-12-18T10:26:55.781980+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Introducing Fable 5.2 and Mythos 5.2",
+    "summary_he": "Introducing Fable 5.2 and Mythos 5.2",
+    "details_he": ""
+  },
+  {
+    "id": "937cd16aeca5dcac",
+    "title_original": "Model DetailsFableMythos",
+    "url": "https://www.anthropic.com/claude/fable",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-18T10:26:55.781980+00:00",
+    "fetched_at": "2026-12-18T10:26:55.781980+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/fable"
+      },
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/mythos"
+      }
+    ],
+    "duplicate_count": 2,
+    "title_he": "Model DetailsFableMythos",
+    "summary_he": "Model DetailsFableMythos",
+    "details_he": ""
+  },
+  {
+    "id": "8f7dd2ebd742905d",
+    "title_original": "System CardView",
+    "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-18T10:26:55.781980+00:00",
+    "fetched_at": "2026-12-18T10:26:55.781980+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "System CardView",
+    "summary_he": "System CardView",
+    "details_he": ""
+  },
+  {
+    "id": "45612d4619641f3d",
+    "title_original": "A new Rekoobe variant seen in the wild",
+    "url": "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/",
+    "description": "Kaspersky GERT discovered a new variant of the Rekoobe backdoor targeting Linux systems. It’s based on open-source Tiny SHell, uses XOR and AES encryption, and changes the SELinux context.",
+    "source_name": "Kaspersky Securelist",
+    "source_url": "https://securelist.com",
+    "category": "cyber",
+    "published": "2026-12-18T08:00:20+00:00",
+    "fetched_at": "2026-12-18T10:27:01.696740+00:00",
+    "sources": [
+      {
+        "name": "Kaspersky Securelist",
+        "url": "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "A new Rekoobe variant seen in the wild",
+    "summary_he": "Kaspersky GERT discovered a new variant of the Rekoobe backdoor targeting Linux systems. It’s based on open-source Tiny SHell, uses XOR and AES encryption, and changes the SELinux context.",
+    "details_he": ""
+  },
+  {
+    "id": "d3c7ca7d5a24b352",
+    "title_original": "Hostile Harbor: The Phishing Kit That Takes Over Microsoft 365 Accounts in 18 Seconds",
+    "url": "https://blog.checkpoint.com/email-security/hostile-harbor-the-phishing-kit-that-takes-over-microsoft-365-accounts-in-18-seconds/",
+    "description": "A familiar email, a link that starts on a trusted domain, and an automated account takeover that survives a password reset. Phishing emails are getting harder to spot because the links in them increasingly look, and start out, legitimate. Hostile Harbor, a phishing kit documented in mid-December, is a clear example. It is an adversary-in-the-middle (AitM) kit that relays real Microsoft 365 sign-ins, captures the session, and then scripts the takeover. In as little as 18 seconds after its first sign-in, it registers an authenticator the attacker controls. Published reports tie the kit to more than 2,890 successful logins across […]The postHostile Harbor: The Phishing Kit That Takes Over Microsoft 365 Accounts in 18 Secondsappeared first onCheck Point Blog.",
+    "source_name": "Check Point Blog",
+    "source_url": "https://blog.checkpoint.com",
+    "category": "cyber",
+    "published": "2026-12-17T21:16:33+00:00",
+    "fetched_at": "2026-12-18T10:27:06.331981+00:00",
+    "sources": [
+      {
+        "name": "Check Point Blog",
+        "url": "https://blog.checkpoint.com/email-security/hostile-harbor-the-phishing-kit-that-takes-over-microsoft-365-accounts-in-18-seconds/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Hostile Harbor: The Phishing Kit That Takes Over Microsoft 365 Accounts in 18 Seconds",
+    "summary_he": "A familiar email, a link that starts on a trusted domain, and an automated account takeover that survives a password reset. Phishing emails are getting harder to spot because the links in them increasingly look, and start out, legitimate. Hostile Harbor, a phishing kit documented in mid-December, is a clear example. It is an adversary-in-the-middle (AitM) kit that relays real Microsoft 365 sign-ins, captures the session, and then scripts the takeover. In as little as 18 seconds after its first sign-in, it registers an authenticator the attacker controls. Published reports tie the kit to more than 2,890 successful logins across […]The postHostile Harbor: The Phishing Kit That Takes Over Microsoft 365 Accounts in 18 Secondsappeared first onCheck Point Blog.",
+    "details_he": ""
+  },
+  {
+    "id": "4f5f04637eeaddfa",
+    "title_original": "How Project Hyenas found a missing reference in ksmbd",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+    "description": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server.The postHow Project Hyenas found a missing reference in ksmbdappeared first onMicrosoft Security Blog.",
+    "source_name": "Microsoft Security",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/",
+    "category": "cyber",
+    "published": "2026-12-17T21:07:16+00:00",
+    "fetched_at": "2026-12-18T10:26:58.167879+00:00",
+    "sources": [
+      {
+        "name": "Microsoft Security",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "How Project Hyenas found a missing reference in ksmbd",
+    "summary_he": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server.The postHow Project Hyenas found a missing reference in ksmbdappeared first onMicrosoft Security Blog.",
+    "details_he": ""
+  },
+  {
+    "id": "597c22ad5002088a",
+    "title_original": "Defending Against a New Generation of AI-Powered Attacks",
+    "url": "https://www.wiz.io/blog/defending-against-ai-powered-attacks",
+    "description": "AI-powered attacks are moving from initial access to impact in minutes. Learn what this shift changes for defenders and the practical steps teams can take to prevent and respond to these threats with Wiz.",
+    "source_name": "Wiz Blog",
+    "source_url": "https://www.wiz.io/blog",
+    "category": "cyber",
+    "published": "2026-12-17T18:31:22+00:00",
+    "fetched_at": "2026-12-18T10:27:03.065994+00:00",
+    "sources": [
+      {
+        "name": "Wiz Blog",
+        "url": "https://www.wiz.io/blog/defending-against-ai-powered-attacks"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Defending Against a New Generation of AI-Powered Attacks",
+    "summary_he": "AI-powered attacks are moving from initial access to impact in minutes. Learn what this shift changes for defenders and the practical steps teams can take to prevent and respond to these threats with Wiz.",
+    "details_he": ""
+  },
+  {
+    "id": "9564588386721b40",
+    "title_original": "Threat landscape for industrial automation systems. Q3 2026",
+    "url": "https://securelist.com/industrial-threat-report-q3-2026/122383/",
+    "description": "The report contains Q3 2026 statistics on threats blocked on ICS computer, including spyware, ransomware, miners, viruses, worms, and phishing.",
+    "source_name": "Kaspersky Securelist",
+    "source_url": "https://securelist.com",
+    "category": "cyber",
+    "published": "2026-12-17T14:28:47+00:00",
+    "fetched_at": "2026-12-18T10:27:01.696740+00:00",
+    "sources": [
+      {
+        "name": "Kaspersky Securelist",
+        "url": "https://securelist.com/industrial-threat-report-q3-2026/122383/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Threat landscape for industrial automation systems. Q3 2026",
+    "summary_he": "The report contains Q3 2026 statistics on threats blocked on ICS computer, including spyware, ransomware, miners, viruses, worms, and phishing.",
+    "details_he": ""
+  }
+]
