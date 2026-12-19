@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T10:27:10.213573+00:00",
+  "timestamp": "2026-12-19T09:57:03.527465+00:00",
   "errors": [
     {
       "title": "Learn more",
@@ -32,31 +32,31 @@
       "has_details": false
     },
     {
-      "title": "A new Rekoobe variant seen in the wild",
+      "title": "The Good, the Bad and the Ugly in Cybersecurity - Week 51 (2026)",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
     },
     {
-      "title": "Hostile Harbor: The Phishing Kit That Takes Over Microsoft 365 Accounts in 18 Se",
+      "title": "Accelerating the transition to stronger cryptography",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
     },
     {
-      "title": "How Project Hyenas found a missing reference in ksmbd",
+      "title": "MDASH helps teams strengthen cryptography in source code",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
     },
     {
-      "title": "Defending Against a New Generation of AI-Powered Attacks",
+      "title": "NemesIIS: From One HTTP Request to Stolen Machine Keys",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
     },
     {
-      "title": "Threat landscape for industrial automation systems. Q3 2026",
+      "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral ",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
@@ -66,6 +66,6 @@
   "api_test_detail": "model=llama-3.1-8b-instant, error=NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
   "success": 0,
   "fallback": 10,
-  "total_scanned": 92,
+  "total_scanned": 57,
   "selected": 10
 }

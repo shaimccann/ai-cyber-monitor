@@ -1,0 +1,216 @@
+[
+  {
+    "id": "b79b23591ec453b2",
+    "title_original": "Learn more",
+    "url": "https://www.anthropic.com/conjectures",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-19T09:56:45.933629+00:00",
+    "fetched_at": "2026-12-19T09:56:45.933629+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/conjectures"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Learn more",
+    "summary_he": "Learn more",
+    "details_he": ""
+  },
+  {
+    "id": "6860191e0b090e4c",
+    "title_original": "Announcements",
+    "url": "https://www.anthropic.com/news/announcements",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-19T09:56:45.933629+00:00",
+    "fetched_at": "2026-12-19T09:56:45.933629+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/announcements"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Announcements",
+    "summary_he": "Announcements",
+    "details_he": ""
+  },
+  {
+    "id": "7966758b57faa18d",
+    "title_original": "Introducing Fable 5.2 and Mythos 5.2",
+    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-19T09:56:45.933629+00:00",
+    "fetched_at": "2026-12-19T09:56:45.933629+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Introducing Fable 5.2 and Mythos 5.2",
+    "summary_he": "Introducing Fable 5.2 and Mythos 5.2",
+    "details_he": ""
+  },
+  {
+    "id": "fa793c1e1ff366ff",
+    "title_original": "Model DetailsFableMythos",
+    "url": "https://www.anthropic.com/claude/fable",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-19T09:56:45.933629+00:00",
+    "fetched_at": "2026-12-19T09:56:45.933629+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/fable"
+      },
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/mythos"
+      }
+    ],
+    "duplicate_count": 2,
+    "title_he": "Model DetailsFableMythos",
+    "summary_he": "Model DetailsFableMythos",
+    "details_he": ""
+  },
+  {
+    "id": "9041cc663174a2a6",
+    "title_original": "System CardView",
+    "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-19T09:56:45.933629+00:00",
+    "fetched_at": "2026-12-19T09:56:45.933629+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "System CardView",
+    "summary_he": "System CardView",
+    "details_he": ""
+  },
+  {
+    "id": "a8b753110d25e511",
+    "title_original": "The Good, the Bad and the Ugly in Cybersecurity - Week 51 (2026)",
+    "url": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-51-8/",
+    "description": "Police disrupt Akira's infrastructure, TA393 builds rapport with Gulf targets before phishing, and AI-assisted attackers breach the DoJ via NemesIIS.",
+    "source_name": "SentinelOne Labs",
+    "source_url": "https://www.sentinelone.com",
+    "category": "cyber",
+    "published": "2026-12-18T18:06:17+00:00",
+    "fetched_at": "2026-12-19T09:56:53.268369+00:00",
+    "sources": [
+      {
+        "name": "SentinelOne Labs",
+        "url": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-51-8/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "The Good, the Bad and the Ugly in Cybersecurity - Week 51 (2026)",
+    "summary_he": "Police disrupt Akira's infrastructure, TA393 builds rapport with Gulf targets before phishing, and AI-assisted attackers breach the DoJ via NemesIIS.",
+    "details_he": ""
+  },
+  {
+    "id": "9c23f00c14a2bec9",
+    "title_original": "Accelerating the transition to stronger cryptography",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+    "description": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced.The postAccelerating the transition to stronger cryptographyappeared first onMicrosoft Security Blog.",
+    "source_name": "Microsoft Security",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/",
+    "category": "cyber",
+    "published": "2026-12-18T17:00:00+00:00",
+    "fetched_at": "2026-12-19T09:56:48.980906+00:00",
+    "sources": [
+      {
+        "name": "Microsoft Security",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Accelerating the transition to stronger cryptography",
+    "summary_he": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced.The postAccelerating the transition to stronger cryptographyappeared first onMicrosoft Security Blog.",
+    "details_he": ""
+  },
+  {
+    "id": "6c9b67e27974bb93",
+    "title_original": "MDASH helps teams strengthen cryptography in source code",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+    "description": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography.The postMDASH helps teams strengthen cryptography in source codeappeared first onMicrosoft Security Blog.",
+    "source_name": "Microsoft Security",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/",
+    "category": "cyber",
+    "published": "2026-12-18T17:00:00+00:00",
+    "fetched_at": "2026-12-19T09:56:48.980906+00:00",
+    "sources": [
+      {
+        "name": "Microsoft Security",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "MDASH helps teams strengthen cryptography in source code",
+    "summary_he": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography.The postMDASH helps teams strengthen cryptography in source codeappeared first onMicrosoft Security Blog.",
+    "details_he": ""
+  },
+  {
+    "id": "8eb744d042be3648",
+    "title_original": "NemesIIS: From One HTTP Request to Stolen Machine Keys",
+    "url": "https://www.sentinelone.com/blog/nemesiis-from-one-http-request-to-stolen-machine-keys/",
+    "description": "A technical breakdown on how NemesIIS turns one unauthenticated HTTP request into ASP.NET code injection, stolen machine keys, web shells, and SYSTEM access.",
+    "source_name": "SentinelOne Labs",
+    "source_url": "https://www.sentinelone.com",
+    "category": "cyber",
+    "published": "2026-12-18T16:08:45+00:00",
+    "fetched_at": "2026-12-19T09:56:53.268369+00:00",
+    "sources": [
+      {
+        "name": "SentinelOne Labs",
+        "url": "https://www.sentinelone.com/blog/nemesiis-from-one-http-request-to-stolen-machine-keys/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "NemesIIS: From One HTTP Request to Stolen Machine Keys",
+    "summary_he": "A technical breakdown on how NemesIIS turns one unauthenticated HTTP request into ASP.NET code injection, stolen machine keys, web shells, and SYSTEM access.",
+    "details_he": ""
+  },
+  {
+    "id": "c8a5d8d7d9b6418d",
+    "title_original": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+    "url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+    "description": "Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them.The postThe Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movementappeared first onUnit 42.",
+    "source_name": "Palo Alto Unit 42",
+    "source_url": "https://unit42.paloaltonetworks.com",
+    "category": "cyber",
+    "published": "2026-12-18T15:00:21+00:00",
+    "fetched_at": "2026-12-19T09:56:51.734614+00:00",
+    "sources": [
+      {
+        "name": "Palo Alto Unit 42",
+        "url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+    "summary_he": "Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them.The postThe Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movementappeared first onUnit 42.",
+    "details_he": ""
+  }
+]
