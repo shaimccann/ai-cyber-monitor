@@ -1,0 +1,153 @@
+[
+  {
+    "id": "ee0a24fa12181444",
+    "title_original": "Learn more",
+    "url": "https://www.anthropic.com/conjectures",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-20T09:59:57.530961+00:00",
+    "fetched_at": "2026-12-20T09:59:57.530961+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/conjectures"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Learn more",
+    "summary_he": "Learn more",
+    "details_he": ""
+  },
+  {
+    "id": "34133db7b3535a04",
+    "title_original": "Announcements",
+    "url": "https://www.anthropic.com/news/announcements",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-20T09:59:57.530961+00:00",
+    "fetched_at": "2026-12-20T09:59:57.530961+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/announcements"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Announcements",
+    "summary_he": "Announcements",
+    "details_he": ""
+  },
+  {
+    "id": "fcee9c663c2ebb8a",
+    "title_original": "Introducing Fable 5.2 and Mythos 5.2",
+    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-20T09:59:57.530961+00:00",
+    "fetched_at": "2026-12-20T09:59:57.530961+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Introducing Fable 5.2 and Mythos 5.2",
+    "summary_he": "Introducing Fable 5.2 and Mythos 5.2",
+    "details_he": ""
+  },
+  {
+    "id": "546c286ba4c7e61d",
+    "title_original": "Model DetailsFableMythos",
+    "url": "https://www.anthropic.com/claude/fable",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-20T09:59:57.530961+00:00",
+    "fetched_at": "2026-12-20T09:59:57.530961+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/fable"
+      },
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/mythos"
+      }
+    ],
+    "duplicate_count": 2,
+    "title_he": "Model DetailsFableMythos",
+    "summary_he": "Model DetailsFableMythos",
+    "details_he": ""
+  },
+  {
+    "id": "f980d1a627b8bb52",
+    "title_original": "System CardView",
+    "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-20T09:59:57.530961+00:00",
+    "fetched_at": "2026-12-20T09:59:57.530961+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "System CardView",
+    "summary_he": "System CardView",
+    "details_he": ""
+  },
+  {
+    "id": "87105d357da6eebc",
+    "title_original": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+    "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+    "description": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks.The postFresh Acronis cPanel Backup Plugin Flaws Exploited in Attacksappeared first onSecurityWeek.",
+    "source_name": "SecurityWeek",
+    "source_url": "https://www.securityweek.com",
+    "category": "cyber",
+    "published": "2026-12-19T12:58:06+00:00",
+    "fetched_at": "2026-12-20T09:59:59.904956+00:00",
+    "sources": [
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+    "summary_he": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks.The postFresh Acronis cPanel Backup Plugin Flaws Exploited in Attacksappeared first onSecurityWeek.",
+    "details_he": ""
+  },
+  {
+    "id": "3c21eb596537508c",
+    "title_original": "Russian Jailed in US for Role in ICS Hacking Spree",
+    "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+    "description": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems.The postRussian Jailed in US for Role in ICS Hacking Spreeappeared first onSecurityWeek.",
+    "source_name": "SecurityWeek",
+    "source_url": "https://www.securityweek.com",
+    "category": "cyber",
+    "published": "2026-12-19T12:24:27+00:00",
+    "fetched_at": "2026-12-20T09:59:59.904956+00:00",
+    "sources": [
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Russian Jailed in US for Role in ICS Hacking Spree",
+    "summary_he": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems.The postRussian Jailed in US for Role in ICS Hacking Spreeappeared first onSecurityWeek.",
+    "details_he": ""
+  }
+]

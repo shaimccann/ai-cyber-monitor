@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T09:57:03.527465+00:00",
+  "timestamp": "2026-12-20T10:00:13.964050+00:00",
   "errors": [
     {
       "title": "Learn more",
@@ -32,31 +32,13 @@
       "has_details": false
     },
     {
-      "title": "The Good, the Bad and the Ugly in Cybersecurity - Week 51 (2026)",
+      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
     },
     {
-      "title": "Accelerating the transition to stronger cryptography",
-      "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
-      "summary_preview": "",
-      "has_details": false
-    },
-    {
-      "title": "MDASH helps teams strengthen cryptography in source code",
-      "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
-      "summary_preview": "",
-      "has_details": false
-    },
-    {
-      "title": "NemesIIS: From One HTTP Request to Stolen Machine Keys",
-      "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
-      "summary_preview": "",
-      "has_details": false
-    },
-    {
-      "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral ",
+      "title": "Russian Jailed in US for Role in ICS Hacking Spree",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
@@ -65,7 +47,7 @@
   "api_test": "FAILED",
   "api_test_detail": "model=llama-3.1-8b-instant, error=NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
   "success": 0,
-  "fallback": 10,
-  "total_scanned": 57,
-  "selected": 10
+  "fallback": 7,
+  "total_scanned": 25,
+  "selected": 7
 }
