@@ -1,0 +1,216 @@
+[
+  {
+    "id": "ab65f9cda79ff1cf",
+    "title_original": "Learn more",
+    "url": "https://www.anthropic.com/conjectures",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-21T11:40:03.658497+00:00",
+    "fetched_at": "2026-12-21T11:40:03.658497+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/conjectures"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Learn more",
+    "summary_he": "Learn more",
+    "details_he": ""
+  },
+  {
+    "id": "43a4e6aabcff9e4a",
+    "title_original": "Announcements",
+    "url": "https://www.anthropic.com/news/announcements",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-21T11:40:03.658497+00:00",
+    "fetched_at": "2026-12-21T11:40:03.658497+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/announcements"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Announcements",
+    "summary_he": "Announcements",
+    "details_he": ""
+  },
+  {
+    "id": "cd89299d5a461164",
+    "title_original": "Introducing Fable 5.2 and Mythos 5.2",
+    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-21T11:40:03.658497+00:00",
+    "fetched_at": "2026-12-21T11:40:03.658497+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Introducing Fable 5.2 and Mythos 5.2",
+    "summary_he": "Introducing Fable 5.2 and Mythos 5.2",
+    "details_he": ""
+  },
+  {
+    "id": "09803e76005da87a",
+    "title_original": "Model DetailsFableMythos",
+    "url": "https://www.anthropic.com/claude/fable",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-21T11:40:03.658497+00:00",
+    "fetched_at": "2026-12-21T11:40:03.658497+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/fable"
+      },
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/mythos"
+      }
+    ],
+    "duplicate_count": 2,
+    "title_he": "Model DetailsFableMythos",
+    "summary_he": "Model DetailsFableMythos",
+    "details_he": ""
+  },
+  {
+    "id": "7bb5d80706f17f4e",
+    "title_original": "System CardView",
+    "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-21T11:40:03.658497+00:00",
+    "fetched_at": "2026-12-21T11:40:03.658497+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "System CardView",
+    "summary_he": "System CardView",
+    "details_he": ""
+  },
+  {
+    "id": "0d1dfca6c9b29d05",
+    "title_original": "A structured approach to SIEM operations: from onboarding log sources to detecting incidents",
+    "url": "https://securelist.com/structured-approach-to-siem-operations/122372/",
+    "description": "Kaspersky's hands-on experience deploying and evolving a SIEM: how to choose log sources, set up correlation rules, and keep quality in check. At the end of this post, you'll find an operations checklist.",
+    "source_name": "Kaspersky Securelist",
+    "source_url": "https://securelist.com",
+    "category": "cyber",
+    "published": "2026-12-21T10:00:34+00:00",
+    "fetched_at": "2026-12-21T11:40:09.299806+00:00",
+    "sources": [
+      {
+        "name": "Kaspersky Securelist",
+        "url": "https://securelist.com/structured-approach-to-siem-operations/122372/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "A structured approach to SIEM operations: from onboarding log sources to detecting incidents",
+    "summary_he": "Kaspersky's hands-on experience deploying and evolving a SIEM: how to choose log sources, set up correlation rules, and keep quality in check. At the end of this post, you'll find an operations checklist.",
+    "details_he": ""
+  },
+  {
+    "id": "2141a4b2f91920ae",
+    "title_original": "Would You Hear About Your Supplier’s Breach from the News? Half of UK Security Leaders Say Yes",
+    "url": "https://blog.checkpoint.com/security/would-you-hear-about-your-suppliers-breach-from-the-news-half-of-uk-security-leaders-say-yes/",
+    "description": "Imagine reading about a breach at one of your key suppliers in the morning headlines, before anyone from that supplier has picked up the phone. For more than half of UK security leaders, that is the most likely way they would find out. The research lands as the Government launches its National Cyber Action Plan. Security Minister Dan Jarvis said AI is “exposing chronic vulnerabilities that have existed for far too long” and that cyber security is “the responsibility of every individual, every organisation and every business in the UK.” Our new report, AI Without Compromise: Securing the Future of […]The postWould You Hear About Your Supplier’s Breach from the News? Half of UK Security Leaders Say Yesappeared first onCheck Point Blog.",
+    "source_name": "Check Point Blog",
+    "source_url": "https://blog.checkpoint.com",
+    "category": "cyber",
+    "published": "2026-12-21T07:00:46+00:00",
+    "fetched_at": "2026-12-21T11:40:19.364062+00:00",
+    "sources": [
+      {
+        "name": "Check Point Blog",
+        "url": "https://blog.checkpoint.com/security/would-you-hear-about-your-suppliers-breach-from-the-news-half-of-uk-security-leaders-say-yes/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Would You Hear About Your Supplier’s Breach from the News? Half of UK Security Leaders Say Yes",
+    "summary_he": "Imagine reading about a breach at one of your key suppliers in the morning headlines, before anyone from that supplier has picked up the phone. For more than half of UK security leaders, that is the most likely way they would find out. The research lands as the Government launches its National Cyber Action Plan. Security Minister Dan Jarvis said AI is “exposing chronic vulnerabilities that have existed for far too long” and that cyber security is “the responsibility of every individual, every organisation and every business in the UK.” Our new report, AI Without Compromise: Securing the Future of […]The postWould You Hear About Your Supplier’s Breach from the News? Half of UK Security Leaders Say Yesappeared first onCheck Point Blog.",
+    "details_he": ""
+  },
+  {
+    "id": "13b9a1fcaf0e454b",
+    "title_original": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+    "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+    "description": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal virtual assets.\n\n\"TraderTraitor actors operated a fictitious company, 'CITA",
+    "source_name": "The Hacker News",
+    "source_url": "https://thehackernews.com",
+    "category": "cyber",
+    "published": "2026-12-21T12:57:23+05:30",
+    "fetched_at": "2026-12-21T11:40:05.602617+00:00",
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+    "summary_he": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal virtual assets.\n\n\"TraderTraitor actors operated a fictitious company, 'CITA",
+    "details_he": ""
+  },
+  {
+    "id": "6a38e1adf1db14fd",
+    "title_original": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
+    "url": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
+    "description": "Hollie Hennessy of Omdia explains why air gapping and legacy defenses no longer protect OT environments, and how AI, weak visibility and slow identity management adoption widen security gaps.",
+    "source_name": "Dark Reading",
+    "source_url": "https://www.darkreading.com",
+    "category": "cyber",
+    "published": "2026-12-21T11:30:35+00:00",
+    "fetched_at": "2026-12-21T11:40:05.855752+00:00",
+    "sources": [
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
+    "summary_he": "Hollie Hennessy of Omdia explains why air gapping and legacy defenses no longer protect OT environments, and how AI, weak visibility and slow identity management adoption widen security gaps.",
+    "details_he": ""
+  },
+  {
+    "id": "f3f92824cebd1f8e",
+    "title_original": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+    "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+    "description": "OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude.The postOpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilitiesappeared first onSecurityWeek.",
+    "source_name": "SecurityWeek",
+    "source_url": "https://www.securityweek.com",
+    "category": "cyber",
+    "published": "2026-12-21T11:17:50+00:00",
+    "fetched_at": "2026-12-21T11:40:06.277320+00:00",
+    "sources": [
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+    "summary_he": "OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude.The postOpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilitiesappeared first onSecurityWeek.",
+    "details_he": ""
+  }
+]
