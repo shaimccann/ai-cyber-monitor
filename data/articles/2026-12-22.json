@@ -1,0 +1,216 @@
+[
+  {
+    "id": "dba68bd76c29e958",
+    "title_original": "Read moreTry Claude",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-22T11:17:19.121415+00:00",
+    "fetched_at": "2026-12-22T11:17:19.121415+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Read moreTry Claude",
+    "summary_he": "Read moreTry Claude",
+    "details_he": ""
+  },
+  {
+    "id": "ccd906bcf4b93854",
+    "title_original": "Try Claude",
+    "url": "https://claude.ai/",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-22T11:17:19.121415+00:00",
+    "fetched_at": "2026-12-22T11:17:19.121415+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://claude.ai/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Try Claude",
+    "summary_he": "Try Claude",
+    "details_he": ""
+  },
+  {
+    "id": "42ab6002ba8b7c2f",
+    "title_original": "Announcements",
+    "url": "https://www.anthropic.com/news/announcements",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-22T11:17:19.121415+00:00",
+    "fetched_at": "2026-12-22T11:17:19.121415+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/announcements"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Announcements",
+    "summary_he": "Announcements",
+    "details_he": ""
+  },
+  {
+    "id": "aa4eca62ca82ef68",
+    "title_original": "Model DetailsOpusSonnet",
+    "url": "https://www.anthropic.com/claude/opus",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-22T11:17:19.121415+00:00",
+    "fetched_at": "2026-12-22T11:17:19.121415+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/opus"
+      },
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/sonnet"
+      }
+    ],
+    "duplicate_count": 2,
+    "title_he": "Model DetailsOpusSonnet",
+    "summary_he": "Model DetailsOpusSonnet",
+    "details_he": ""
+  },
+  {
+    "id": "6a6c6c70122e624d",
+    "title_original": "System CardView",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-22T11:17:19.121415+00:00",
+    "fetched_at": "2026-12-22T11:17:19.121415+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "System CardView",
+    "summary_he": "System CardView",
+    "details_he": ""
+  },
+  {
+    "id": "d76edae8eefd1c9b",
+    "title_original": "How I taught a fly to detect vishing emails",
+    "url": "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/",
+    "description": "A Kaspersky expert has built an algorithm that detects TOAD attacks using the Drosophila connectome. We're testing whether a neural map of a fly's brain can spot vishing.",
+    "source_name": "Kaspersky Securelist",
+    "source_url": "https://securelist.com",
+    "category": "cyber",
+    "published": "2026-12-22T08:00:17+00:00",
+    "fetched_at": "2026-12-22T11:17:26.145670+00:00",
+    "sources": [
+      {
+        "name": "Kaspersky Securelist",
+        "url": "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "How I taught a fly to detect vishing emails",
+    "summary_he": "A Kaspersky expert has built an algorithm that detects TOAD attacks using the Drosophila connectome. We're testing whether a neural map of a fly's brain can spot vishing.",
+    "details_he": ""
+  },
+  {
+    "id": "9ed4d95149884f9f",
+    "title_original": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+    "description": "Learn how Microsoft Perception and Defender help you counter agentic attacks like ARTEX, from web app pen testing to automated incident remediation.The postMeeting the pace of AI-powered attacks: New agentic defenses against ARTEXappeared first onMicrosoft Security Blog.",
+    "source_name": "Microsoft Security",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/",
+    "category": "cyber",
+    "published": "2026-12-22T02:00:00+00:00",
+    "fetched_at": "2026-12-22T11:17:23.214845+00:00",
+    "sources": [
+      {
+        "name": "Microsoft Security",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+    "summary_he": "Learn how Microsoft Perception and Defender help you counter agentic attacks like ARTEX, from web app pen testing to automated incident remediation.The postMeeting the pace of AI-powered attacks: New agentic defenses against ARTEXappeared first onMicrosoft Security Blog.",
+    "details_he": ""
+  },
+  {
+    "id": "16238177c970282f",
+    "title_original": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+    "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+    "description": "We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies.The postBreaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworksappeared first onUnit 42.",
+    "source_name": "Palo Alto Unit 42",
+    "source_url": "https://unit42.paloaltonetworks.com",
+    "category": "cyber",
+    "published": "2026-12-21T22:15:05+00:00",
+    "fetched_at": "2026-12-22T11:17:26.050703+00:00",
+    "sources": [
+      {
+        "name": "Palo Alto Unit 42",
+        "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+    "summary_he": "We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies.The postBreaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworksappeared first onUnit 42.",
+    "details_he": ""
+  },
+  {
+    "id": "f1a2c5b43b664823",
+    "title_original": "21st December– Threat Intelligence Report",
+    "url": "https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/",
+    "description": "For the latest discoveries in cyber research for the week of 21st December, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES The U.S. Social Security Administration suspended digital connections to state agencies after AI-backed attacks disrupted 17 state unemployment systems, aiming to prevent incidents from spreading through systems used to verify applicants’ identities. […]The post21st December– Threat Intelligence Reportappeared first onCheck Point Research.",
+    "source_name": "Check Point Research",
+    "source_url": "https://research.checkpoint.com",
+    "category": "cyber",
+    "published": "2026-12-21T17:23:50+00:00",
+    "fetched_at": "2026-12-22T11:17:27.497383+00:00",
+    "sources": [
+      {
+        "name": "Check Point Research",
+        "url": "https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "21st December– Threat Intelligence Report",
+    "summary_he": "For the latest discoveries in cyber research for the week of 21st December, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES The U.S. Social Security Administration suspended digital connections to state agencies after AI-backed attacks disrupted 17 state unemployment systems, aiming to prevent incidents from spreading through systems used to verify applicants’ identities. […]The post21st December– Threat Intelligence Reportappeared first onCheck Point Research.",
+    "details_he": ""
+  },
+  {
+    "id": "eace49859cc88ce6",
+    "title_original": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
+    "description": "CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure.The postBeyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworksappeared first onMicrosoft Security Blog.",
+    "source_name": "Microsoft Security",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/",
+    "category": "cyber",
+    "published": "2026-12-21T16:48:41+00:00",
+    "fetched_at": "2026-12-22T11:17:23.214845+00:00",
+    "sources": [
+      {
+        "name": "Microsoft Security",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+    "summary_he": "CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure.The postBeyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworksappeared first onMicrosoft Security Blog.",
+    "details_he": ""
+  }
+]
