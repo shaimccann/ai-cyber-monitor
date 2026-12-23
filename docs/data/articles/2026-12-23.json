@@ -1,0 +1,216 @@
+[
+  {
+    "id": "06433340f2daad1d",
+    "title_original": "Read moreTry Claude",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-23T11:20:33.374579+00:00",
+    "fetched_at": "2026-12-23T11:20:33.374579+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Read moreTry Claude",
+    "summary_he": "Read moreTry Claude",
+    "details_he": ""
+  },
+  {
+    "id": "cb04dfeca65ca7f8",
+    "title_original": "Try Claude",
+    "url": "https://claude.ai/",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-23T11:20:33.374579+00:00",
+    "fetched_at": "2026-12-23T11:20:33.374579+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://claude.ai/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Try Claude",
+    "summary_he": "Try Claude",
+    "details_he": ""
+  },
+  {
+    "id": "68ba2c751aea462d",
+    "title_original": "Announcements",
+    "url": "https://www.anthropic.com/news/announcements",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-23T11:20:33.374579+00:00",
+    "fetched_at": "2026-12-23T11:20:33.374579+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/announcements"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Announcements",
+    "summary_he": "Announcements",
+    "details_he": ""
+  },
+  {
+    "id": "a8c5983a48915635",
+    "title_original": "Model DetailsOpusSonnet",
+    "url": "https://www.anthropic.com/claude/opus",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-23T11:20:33.374579+00:00",
+    "fetched_at": "2026-12-23T11:20:33.374579+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/opus"
+      },
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/sonnet"
+      }
+    ],
+    "duplicate_count": 2,
+    "title_he": "Model DetailsOpusSonnet",
+    "summary_he": "Model DetailsOpusSonnet",
+    "details_he": ""
+  },
+  {
+    "id": "0064081afe8e7c4d",
+    "title_original": "System CardView",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-23T11:20:33.374579+00:00",
+    "fetched_at": "2026-12-23T11:20:33.374579+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "System CardView",
+    "summary_he": "System CardView",
+    "details_he": ""
+  },
+  {
+    "id": "01ea85fc4d702533",
+    "title_original": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
+    "url": "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/",
+    "description": "A Kaspersky GERT expert describes the Web3 incident: how valid notary signatures, different parsers, and weak value checks in the Verus-Ethereum bridge led to millions in losses.",
+    "source_name": "Kaspersky Securelist",
+    "source_url": "https://securelist.com",
+    "category": "cyber",
+    "published": "2026-12-23T10:00:34+00:00",
+    "fetched_at": "2026-12-23T11:20:40.450289+00:00",
+    "sources": [
+      {
+        "name": "Kaspersky Securelist",
+        "url": "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
+    "summary_he": "A Kaspersky GERT expert describes the Web3 incident: how valid notary signatures, different parsers, and weak value checks in the Verus-Ethereum bridge led to millions in losses.",
+    "details_he": ""
+  },
+  {
+    "id": "7d471289f33a7abd",
+    "title_original": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+    "description": "Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover.The postStorm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox accessappeared first onMicrosoft Security Blog.",
+    "source_name": "Microsoft Security",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/",
+    "category": "cyber",
+    "published": "2026-12-23T03:35:12+00:00",
+    "fetched_at": "2026-12-23T11:20:36.596578+00:00",
+    "sources": [
+      {
+        "name": "Microsoft Security",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+    "summary_he": "Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover.The postStorm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox accessappeared first onMicrosoft Security Blog.",
+    "details_he": ""
+  },
+  {
+    "id": "adfb7066bf698ec0",
+    "title_original": "Defending against a critical JSON.parse vulnerability in Node.js",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+    "description": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps.The postDefending against a critical JSON.parse vulnerability in Node.jsappeared first onMicrosoft Security Blog.",
+    "source_name": "Microsoft Security",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/",
+    "category": "cyber",
+    "published": "2026-12-23T02:43:08+00:00",
+    "fetched_at": "2026-12-23T11:20:36.596578+00:00",
+    "sources": [
+      {
+        "name": "Microsoft Security",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Defending against a critical JSON.parse vulnerability in Node.js",
+    "summary_he": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps.The postDefending against a critical JSON.parse vulnerability in Node.jsappeared first onMicrosoft Security Blog.",
+    "details_he": ""
+  },
+  {
+    "id": "95ff2f8b6056cced",
+    "title_original": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+    "url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+    "description": "Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers.The postA Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127appeared first onUnit 42.",
+    "source_name": "Palo Alto Unit 42",
+    "source_url": "https://unit42.paloaltonetworks.com",
+    "category": "cyber",
+    "published": "2026-12-22T23:00:48+00:00",
+    "fetched_at": "2026-12-23T11:20:40.369741+00:00",
+    "sources": [
+      {
+        "name": "Palo Alto Unit 42",
+        "url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+    "summary_he": "Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers.The postA Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127appeared first onUnit 42.",
+    "details_he": ""
+  },
+  {
+    "id": "5bfcd63de6b52df9",
+    "title_original": "Do you know which models your AI agents are calling?",
+    "url": "https://www.catonetworks.com/blog/do-you-know-which-models-your-ai-agents-are-calling/",
+    "description": "A developer opens Claude Code to review a change in an internal repository. It’s the same coding agent the company approved. This time, though, the developer has connected it to a model they downloaded and are running on their own endpoint. For security teams, that raises a question. Once you approve a coding agent, how...The postDo you know which models your AI agents are calling?appeared first onCato Networks.",
+    "source_name": "Cato Networks Blog",
+    "source_url": "https://www.catonetworks.com/blog",
+    "category": "cyber",
+    "published": "2026-12-22T13:51:10+00:00",
+    "fetched_at": "2026-12-23T11:20:43.717415+00:00",
+    "sources": [
+      {
+        "name": "Cato Networks Blog",
+        "url": "https://www.catonetworks.com/blog/do-you-know-which-models-your-ai-agents-are-calling/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Do you know which models your AI agents are calling?",
+    "summary_he": "A developer opens Claude Code to review a change in an internal repository. It’s the same coding agent the company approved. This time, though, the developer has connected it to a model they downloaded and are running on their own endpoint. For security teams, that raises a question. Once you approve a coding agent, how...The postDo you know which models your AI agents are calling?appeared first onCato Networks.",
+    "details_he": ""
+  }
+]
