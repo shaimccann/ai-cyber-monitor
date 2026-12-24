@@ -1,0 +1,216 @@
+[
+  {
+    "id": "112889a06308e8be",
+    "title_original": "Read moreTry Claude",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-24T11:19:14.650875+00:00",
+    "fetched_at": "2026-12-24T11:19:14.650875+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Read moreTry Claude",
+    "summary_he": "Read moreTry Claude",
+    "details_he": ""
+  },
+  {
+    "id": "f923d31c46c9f542",
+    "title_original": "Try Claude",
+    "url": "https://claude.ai/",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-24T11:19:14.650875+00:00",
+    "fetched_at": "2026-12-24T11:19:14.650875+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://claude.ai/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Try Claude",
+    "summary_he": "Try Claude",
+    "details_he": ""
+  },
+  {
+    "id": "14705fc34666053c",
+    "title_original": "Announcements",
+    "url": "https://www.anthropic.com/news/announcements",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-24T11:19:14.650875+00:00",
+    "fetched_at": "2026-12-24T11:19:14.650875+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/announcements"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Announcements",
+    "summary_he": "Announcements",
+    "details_he": ""
+  },
+  {
+    "id": "19a27ec9a5662401",
+    "title_original": "Model DetailsOpusSonnet",
+    "url": "https://www.anthropic.com/claude/opus",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-24T11:19:14.650875+00:00",
+    "fetched_at": "2026-12-24T11:19:14.650875+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/opus"
+      },
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/sonnet"
+      }
+    ],
+    "duplicate_count": 2,
+    "title_he": "Model DetailsOpusSonnet",
+    "summary_he": "Model DetailsOpusSonnet",
+    "details_he": ""
+  },
+  {
+    "id": "852db55c095d0a51",
+    "title_original": "System CardView",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-24T11:19:14.650875+00:00",
+    "fetched_at": "2026-12-24T11:19:14.650875+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "System CardView",
+    "summary_he": "System CardView",
+    "details_he": ""
+  },
+  {
+    "id": "5a0a9ec53d78f9c7",
+    "title_original": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
+    "url": "https://securelist.com/operation-system-vulnerability-management/122477/",
+    "description": "Here's how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into.",
+    "source_name": "Kaspersky Securelist",
+    "source_url": "https://securelist.com",
+    "category": "cyber",
+    "published": "2026-12-24T08:00:08+00:00",
+    "fetched_at": "2026-12-24T11:19:21.407768+00:00",
+    "sources": [
+      {
+        "name": "Kaspersky Securelist",
+        "url": "https://securelist.com/operation-system-vulnerability-management/122477/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
+    "summary_he": "Here's how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into.",
+    "details_he": ""
+  },
+  {
+    "id": "09816e4bd3d85b32",
+    "title_original": "2026 Wrapped: Unit 42 Insights Edition",
+    "url": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
+    "description": "Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027.The post2026 Wrapped: Unit 42 Insights Editionappeared first onUnit 42.",
+    "source_name": "Palo Alto Unit 42",
+    "source_url": "https://unit42.paloaltonetworks.com",
+    "category": "cyber",
+    "published": "2026-12-23T23:00:36+00:00",
+    "fetched_at": "2026-12-24T11:19:21.343258+00:00",
+    "sources": [
+      {
+        "name": "Palo Alto Unit 42",
+        "url": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "2026 Wrapped: Unit 42 Insights Edition",
+    "summary_he": "Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027.The post2026 Wrapped: Unit 42 Insights Editionappeared first onUnit 42.",
+    "details_he": ""
+  },
+  {
+    "id": "2a78a5e7245664d1",
+    "title_original": "Behind the prompts: What agentic attackers’ own conversations reveal",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+    "description": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes.The postBehind the prompts: What agentic attackers’ own conversations revealappeared first onMicrosoft Security Blog.",
+    "source_name": "Microsoft Security",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/",
+    "category": "cyber",
+    "published": "2026-12-23T22:22:29+00:00",
+    "fetched_at": "2026-12-24T11:19:19.311306+00:00",
+    "sources": [
+      {
+        "name": "Microsoft Security",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Behind the prompts: What agentic attackers’ own conversations reveal",
+    "summary_he": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes.The postBehind the prompts: What agentic attackers’ own conversations revealappeared first onMicrosoft Security Blog.",
+    "details_he": ""
+  },
+  {
+    "id": "52e26d1715e54a14",
+    "title_original": "Cyber Incident Velocity in the Age of AI-Enabled Attackers",
+    "url": "https://www.wiz.io/blog/ai-cyber-incident-trends-data",
+    "description": "Vetting the AI-powered attack surge with Wiz Research & CIRT telemetry, public data, and AI capability release timelines.",
+    "source_name": "Wiz Blog",
+    "source_url": "https://www.wiz.io/blog",
+    "category": "cyber",
+    "published": "2026-12-23T16:46:14+00:00",
+    "fetched_at": "2026-12-24T11:19:23.278624+00:00",
+    "sources": [
+      {
+        "name": "Wiz Blog",
+        "url": "https://www.wiz.io/blog/ai-cyber-incident-trends-data"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Cyber Incident Velocity in the Age of AI-Enabled Attackers",
+    "summary_he": "Vetting the AI-powered attack surge with Wiz Research & CIRT telemetry, public data, and AI capability release timelines.",
+    "details_he": ""
+  },
+  {
+    "id": "c63387045b9a9207",
+    "title_original": "Stop the action, not the agent: AI agent security for CIOs and CISOs in 2027",
+    "url": "https://www.catonetworks.com/blog/stop-the-action-not-the-agent-ai-agent-security-for-cios-cisos-2027/",
+    "description": "Where we see 2027’s AI agent incidents starting, and how to get ahead of them. Many AI security incidents in 2027 are likely to start with AI agents: the agents on employees’ desktops and the agents organizations build into their business systems. Desktop agents work across an employee’s files, email, and apps. Custom agents are...The postStop the action, not the agent: AI agent security for CIOs and CISOs in 2027appeared first onCato Networks.",
+    "source_name": "Cato Networks Blog",
+    "source_url": "https://www.catonetworks.com/blog",
+    "category": "cyber",
+    "published": "2026-12-23T14:26:05+00:00",
+    "fetched_at": "2026-12-24T11:19:24.462431+00:00",
+    "sources": [
+      {
+        "name": "Cato Networks Blog",
+        "url": "https://www.catonetworks.com/blog/stop-the-action-not-the-agent-ai-agent-security-for-cios-cisos-2027/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Stop the action, not the agent: AI agent security for CIOs and CISOs in 2027",
+    "summary_he": "Where we see 2027’s AI agent incidents starting, and how to get ahead of them. Many AI security incidents in 2027 are likely to start with AI agents: the agents on employees’ desktops and the agents organizations build into their business systems. Desktop agents work across an employee’s files, email, and apps. Custom agents are...The postStop the action, not the agent: AI agent security for CIOs and CISOs in 2027appeared first onCato Networks.",
+    "details_he": ""
+  }
+]
