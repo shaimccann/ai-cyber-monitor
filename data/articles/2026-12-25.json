@@ -1,0 +1,216 @@
+[
+  {
+    "id": "f38a5f489530bea7",
+    "title_original": "Read moreTry Claude",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-25T11:26:06.431192+00:00",
+    "fetched_at": "2026-12-25T11:26:06.431192+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Read moreTry Claude",
+    "summary_he": "Read moreTry Claude",
+    "details_he": ""
+  },
+  {
+    "id": "5ac4a0730e2f6519",
+    "title_original": "Try Claude",
+    "url": "https://claude.ai/",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-25T11:26:06.431192+00:00",
+    "fetched_at": "2026-12-25T11:26:06.431192+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://claude.ai/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Try Claude",
+    "summary_he": "Try Claude",
+    "details_he": ""
+  },
+  {
+    "id": "40267cc976d491cf",
+    "title_original": "Announcements",
+    "url": "https://www.anthropic.com/news/announcements",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-25T11:26:06.431192+00:00",
+    "fetched_at": "2026-12-25T11:26:06.431192+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/announcements"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Announcements",
+    "summary_he": "Announcements",
+    "details_he": ""
+  },
+  {
+    "id": "1e2f97fc4cd6b510",
+    "title_original": "Model DetailsOpusSonnet",
+    "url": "https://www.anthropic.com/claude/opus",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-25T11:26:06.431192+00:00",
+    "fetched_at": "2026-12-25T11:26:06.431192+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/opus"
+      },
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/sonnet"
+      }
+    ],
+    "duplicate_count": 2,
+    "title_he": "Model DetailsOpusSonnet",
+    "summary_he": "Model DetailsOpusSonnet",
+    "details_he": ""
+  },
+  {
+    "id": "ead7afb43f799bdf",
+    "title_original": "System CardView",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-25T11:26:06.431192+00:00",
+    "fetched_at": "2026-12-25T11:26:06.431192+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "System CardView",
+    "summary_he": "System CardView",
+    "details_he": ""
+  },
+  {
+    "id": "65baec25e4e608bd",
+    "title_original": "Ransomware as a Business Model: Inside the Cybercrime Economy",
+    "url": "https://blog.checkpoint.com/security/ransomware-as-a-business-model-inside-the-cybercrime-economy/",
+    "description": "A ransomware demand carries a name, a deadline, and a price. It rarely reveals everyone expecting to profit from the intrusion. The group demanding payment may have supplied the software and extortion infrastructure. Another participant may have compromised the network, while someone else sold the access that made the attack possible. Each can earn money without managing the entire operation. This division of labor helps ransomware businesses scale. It also explains why preventing an attack requires attention well before encryption begins. The business depends on turning access into leverage. Understanding those dependencies helps security teams identify the exposures that make […]The postRansomware as a Business Model: Inside the Cybercrime Economyappeared first onCheck Point Blog.",
+    "source_name": "Check Point Blog",
+    "source_url": "https://blog.checkpoint.com",
+    "category": "cyber",
+    "published": "2026-12-24T13:00:51+00:00",
+    "fetched_at": "2026-12-25T11:26:20.219354+00:00",
+    "sources": [
+      {
+        "name": "Check Point Blog",
+        "url": "https://blog.checkpoint.com/security/ransomware-as-a-business-model-inside-the-cybercrime-economy/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Ransomware as a Business Model: Inside the Cybercrime Economy",
+    "summary_he": "A ransomware demand carries a name, a deadline, and a price. It rarely reveals everyone expecting to profit from the intrusion. The group demanding payment may have supplied the software and extortion infrastructure. Another participant may have compromised the network, while someone else sold the access that made the attack possible. Each can earn money without managing the entire operation. This division of labor helps ransomware businesses scale. It also explains why preventing an attack requires attention well before encryption begins. The business depends on turning access into leverage. Understanding those dependencies helps security teams identify the exposures that make […]The postRansomware as a Business Model: Inside the Cybercrime Economyappeared first onCheck Point Blog.",
+    "details_he": ""
+  },
+  {
+    "id": "90568bc23a0138c6",
+    "title_original": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+    "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+    "description": "",
+    "source_name": "Dark Reading",
+    "source_url": "https://www.darkreading.com",
+    "category": "cyber",
+    "published": "2027-02-09T16:00:00+00:00",
+    "fetched_at": "2026-12-25T11:26:08.797164+00:00",
+    "sources": [
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+    "summary_he": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+    "details_he": ""
+  },
+  {
+    "id": "7a02de0a896cc3e7",
+    "title_original": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+    "description": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026.\n\n\"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
+    "source_name": "The Hacker News",
+    "source_url": "https://thehackernews.com",
+    "category": "cyber",
+    "published": "2026-12-25T15:31:01+05:30",
+    "fetched_at": "2026-12-25T11:26:08.556840+00:00",
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "summary_he": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026.\n\n\"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
+    "details_he": ""
+  },
+  {
+    "id": "8acf32fde9e4bc8b",
+    "title_original": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+    "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+    "description": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.\n\nThe result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
+    "source_name": "The Hacker News",
+    "source_url": "https://thehackernews.com",
+    "category": "cyber",
+    "published": "2026-12-25T14:45:38+05:30",
+    "fetched_at": "2026-12-25T11:26:08.556840+00:00",
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+    "summary_he": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.\n\nThe result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
+    "details_he": ""
+  },
+  {
+    "id": "71bfb0513ed70c09",
+    "title_original": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+    "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "description": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.\n\nApple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception.\n\nResearch by the",
+    "source_name": "The Hacker News",
+    "source_url": "https://thehackernews.com",
+    "category": "cyber",
+    "published": "2026-12-25T12:23:34+05:30",
+    "fetched_at": "2026-12-25T11:26:08.556840+00:00",
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+    "summary_he": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.\n\nApple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception.\n\nResearch by the",
+    "details_he": ""
+  }
+]
