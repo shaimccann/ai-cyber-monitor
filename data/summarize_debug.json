@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T11:26:24.736223+00:00",
+  "timestamp": "2026-12-26T10:53:57.651902+00:00",
   "errors": [
     {
       "title": "Read moreTry Claude",
@@ -32,7 +32,7 @@
       "has_details": false
     },
     {
-      "title": "Ransomware as a Business Model: Inside the Cybercrime Economy",
+      "title": "The Best, the Worst and the Ugliest in Cybersecurity | 2026 Edition",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
@@ -44,19 +44,19 @@
       "has_details": false
     },
     {
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Pass",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVV",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
     },
     {
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs",
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
     },
     {
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PD",
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspect",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
@@ -66,6 +66,6 @@
   "api_test_detail": "model=llama-3.1-8b-instant, error=NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
   "success": 0,
   "fallback": 10,
-  "total_scanned": 49,
+  "total_scanned": 21,
   "selected": 10
 }
