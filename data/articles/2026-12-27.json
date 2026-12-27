@@ -1,0 +1,153 @@
+[
+  {
+    "id": "1236d538e7df92a0",
+    "title_original": "Read moreTry Claude",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-27T11:02:42.791177+00:00",
+    "fetched_at": "2026-12-27T11:02:42.791177+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Read moreTry Claude",
+    "summary_he": "Read moreTry Claude",
+    "details_he": ""
+  },
+  {
+    "id": "29e4e5816ad569c8",
+    "title_original": "Try Claude",
+    "url": "https://claude.ai/",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-27T11:02:42.791177+00:00",
+    "fetched_at": "2026-12-27T11:02:42.791177+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://claude.ai/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Try Claude",
+    "summary_he": "Try Claude",
+    "details_he": ""
+  },
+  {
+    "id": "22cd7baee3b02681",
+    "title_original": "Announcements",
+    "url": "https://www.anthropic.com/news/announcements",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-27T11:02:42.791177+00:00",
+    "fetched_at": "2026-12-27T11:02:42.791177+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/announcements"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Announcements",
+    "summary_he": "Announcements",
+    "details_he": ""
+  },
+  {
+    "id": "780046c481e1b4f5",
+    "title_original": "Model DetailsOpusSonnet",
+    "url": "https://www.anthropic.com/claude/opus",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-27T11:02:42.791177+00:00",
+    "fetched_at": "2026-12-27T11:02:42.791177+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/opus"
+      },
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/sonnet"
+      }
+    ],
+    "duplicate_count": 2,
+    "title_he": "Model DetailsOpusSonnet",
+    "summary_he": "Model DetailsOpusSonnet",
+    "details_he": ""
+  },
+  {
+    "id": "badd6194cffffe12",
+    "title_original": "System CardView",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-27T11:02:42.791177+00:00",
+    "fetched_at": "2026-12-27T11:02:42.791177+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "System CardView",
+    "summary_he": "System CardView",
+    "details_he": ""
+  },
+  {
+    "id": "90568bc23a0138c6",
+    "title_original": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+    "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+    "description": "",
+    "source_name": "Dark Reading",
+    "source_url": "https://www.darkreading.com",
+    "category": "cyber",
+    "published": "2027-02-09T16:00:00+00:00",
+    "fetched_at": "2026-12-27T11:02:44.019479+00:00",
+    "sources": [
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+    "summary_he": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+    "details_he": ""
+  },
+  {
+    "id": "d285be71c8b7813a",
+    "title_original": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+    "url": "https://isc.sans.edu/diary/rss/33656",
+    "description": "Wireshark release5.0.1fixes 17 vulnerabilities and 8 bugs.",
+    "source_name": "SANS ISC",
+    "source_url": "https://isc.sans.edu",
+    "category": "cyber",
+    "published": "2026-12-27T09:37:43+00:00",
+    "fetched_at": "2026-12-27T11:02:45.171359+00:00",
+    "sources": [
+      {
+        "name": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33656"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+    "summary_he": "Wireshark release5.0.1fixes 17 vulnerabilities and 8 bugs.",
+    "details_he": ""
+  }
+]
