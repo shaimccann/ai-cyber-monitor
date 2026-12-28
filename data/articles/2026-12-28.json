@@ -1,0 +1,216 @@
+[
+  {
+    "id": "886f2bc8d441ef98",
+    "title_original": "Read moreTry Claude",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-28T12:56:10.373556+00:00",
+    "fetched_at": "2026-12-28T12:56:10.373556+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Read moreTry Claude",
+    "summary_he": "Read moreTry Claude",
+    "details_he": ""
+  },
+  {
+    "id": "ef0ce22c6ef1138c",
+    "title_original": "Try Claude",
+    "url": "https://claude.ai/",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-28T12:56:10.373556+00:00",
+    "fetched_at": "2026-12-28T12:56:10.373556+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://claude.ai/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Try Claude",
+    "summary_he": "Try Claude",
+    "details_he": ""
+  },
+  {
+    "id": "621fc64f8587b80b",
+    "title_original": "Announcements",
+    "url": "https://www.anthropic.com/news/announcements",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-28T12:56:10.373556+00:00",
+    "fetched_at": "2026-12-28T12:56:10.373556+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/announcements"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Announcements",
+    "summary_he": "Announcements",
+    "details_he": ""
+  },
+  {
+    "id": "97efcca43bcfe364",
+    "title_original": "Model DetailsOpusSonnet",
+    "url": "https://www.anthropic.com/claude/opus",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-28T12:56:10.373556+00:00",
+    "fetched_at": "2026-12-28T12:56:10.373556+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/opus"
+      },
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/sonnet"
+      }
+    ],
+    "duplicate_count": 2,
+    "title_he": "Model DetailsOpusSonnet",
+    "summary_he": "Model DetailsOpusSonnet",
+    "details_he": ""
+  },
+  {
+    "id": "914d1ce31fd96aaa",
+    "title_original": "System CardView",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-28T12:56:10.373556+00:00",
+    "fetched_at": "2026-12-28T12:56:10.373556+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "System CardView",
+    "summary_he": "System CardView",
+    "details_he": ""
+  },
+  {
+    "id": "60bdc843e5eb6822",
+    "title_original": "What happens after infection? A look at common C2 communication methods",
+    "url": "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/",
+    "description": "Kaspersky experts looked at how malware talks to C2 servers, from common methods to rare ones: proxies, beaconing, LOLC2, and dead drop resolvers. We explain how these methods are used in real attacks and how to detect them with KATA.",
+    "source_name": "Kaspersky Securelist",
+    "source_url": "https://securelist.com",
+    "category": "cyber",
+    "published": "2026-12-28T11:00:16+00:00",
+    "fetched_at": "2026-12-28T12:56:16.934876+00:00",
+    "sources": [
+      {
+        "name": "Kaspersky Securelist",
+        "url": "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "What happens after infection? A look at common C2 communication methods",
+    "summary_he": "Kaspersky experts looked at how malware talks to C2 servers, from common methods to rare ones: proxies, beaconing, LOLC2, and dead drop resolvers. We explain how these methods are used in real attacks and how to detect them with KATA.",
+    "details_he": ""
+  },
+  {
+    "id": "dc2d8fc2cc93e838",
+    "title_original": "Turn Zero-Day Intelligence into Verified Protection",
+    "url": "https://blog.checkpoint.com/security/zero-day-response-and-safe-remediation-check-point/",
+    "description": "A critical vulnerability requires security teams to identify affected systems and decide what can protect them. When no vendor fix is available, that response may depend on controls already in the environment. The results show why connecting findings with action is important. Across measured organizations, remediation actions recorded a 99.5% success rate. Over one measured month, protections applied through remediation blocked 21 million attacks within 24 hours of being applied. These figures cover broader remediation activity across multiple action types. For zero-day response, the objective is practical: find the exposure, assess available protection, apply the approved change, and verify the […]The postTurn Zero-Day Intelligence into Verified Protectionappeared first onCheck Point Blog.",
+    "source_name": "Check Point Blog",
+    "source_url": "https://blog.checkpoint.com",
+    "category": "cyber",
+    "published": "2026-12-27T13:00:06+00:00",
+    "fetched_at": "2026-12-28T12:56:23.767188+00:00",
+    "sources": [
+      {
+        "name": "Check Point Blog",
+        "url": "https://blog.checkpoint.com/security/zero-day-response-and-safe-remediation-check-point/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Turn Zero-Day Intelligence into Verified Protection",
+    "summary_he": "A critical vulnerability requires security teams to identify affected systems and decide what can protect them. When no vendor fix is available, that response may depend on controls already in the environment. The results show why connecting findings with action is important. Across measured organizations, remediation actions recorded a 99.5% success rate. Over one measured month, protections applied through remediation blocked 21 million attacks within 24 hours of being applied. These figures cover broader remediation activity across multiple action types. For zero-day response, the objective is practical: find the exposure, assess available protection, apply the approved change, and verify the […]The postTurn Zero-Day Intelligence into Verified Protectionappeared first onCheck Point Blog.",
+    "details_he": ""
+  },
+  {
+    "id": "90568bc23a0138c6",
+    "title_original": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+    "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+    "description": "",
+    "source_name": "Dark Reading",
+    "source_url": "https://www.darkreading.com",
+    "category": "cyber",
+    "published": "2027-02-09T16:00:00+00:00",
+    "fetched_at": "2026-12-28T12:56:11.921759+00:00",
+    "sources": [
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+    "summary_he": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+    "details_he": ""
+  },
+  {
+    "id": "b7d096836e907ae8",
+    "title_original": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+    "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+    "description": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories.The postMistral AI Discloses Security Breach Affecting Vibe Usersappeared first onSecurityWeek.",
+    "source_name": "SecurityWeek",
+    "source_url": "https://www.securityweek.com",
+    "category": "cyber",
+    "published": "2026-12-28T12:15:22+00:00",
+    "fetched_at": "2026-12-28T12:56:12.123876+00:00",
+    "sources": [
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+    "summary_he": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories.The postMistral AI Discloses Security Breach Affecting Vibe Usersappeared first onSecurityWeek.",
+    "details_he": ""
+  },
+  {
+    "id": "7f9667a90eb04a0f",
+    "title_original": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+    "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+    "description": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists.\n\nThe advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
+    "source_name": "The Hacker News",
+    "source_url": "https://thehackernews.com",
+    "category": "cyber",
+    "published": "2026-12-28T11:16:55+05:30",
+    "fetched_at": "2026-12-28T12:56:11.584376+00:00",
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+    "summary_he": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists.\n\nThe advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
+    "details_he": ""
+  }
+]
