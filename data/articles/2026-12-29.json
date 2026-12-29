@@ -1,0 +1,216 @@
+[
+  {
+    "id": "a7d5b3417f14d150",
+    "title_original": "Read moreTry Claude",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-29T12:15:24.480770+00:00",
+    "fetched_at": "2026-12-29T12:15:24.480770+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Read moreTry Claude",
+    "summary_he": "Read moreTry Claude",
+    "details_he": ""
+  },
+  {
+    "id": "0b6fc0272f25463c",
+    "title_original": "Try Claude",
+    "url": "https://claude.ai/",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-29T12:15:24.480770+00:00",
+    "fetched_at": "2026-12-29T12:15:24.480770+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://claude.ai/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Try Claude",
+    "summary_he": "Try Claude",
+    "details_he": ""
+  },
+  {
+    "id": "153a322e4c1efa36",
+    "title_original": "Announcements",
+    "url": "https://www.anthropic.com/news/announcements",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-29T12:15:24.480770+00:00",
+    "fetched_at": "2026-12-29T12:15:24.480770+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/announcements"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Announcements",
+    "summary_he": "Announcements",
+    "details_he": ""
+  },
+  {
+    "id": "166adfe169889603",
+    "title_original": "Model DetailsOpusSonnet",
+    "url": "https://www.anthropic.com/claude/opus",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-29T12:15:24.480770+00:00",
+    "fetched_at": "2026-12-29T12:15:24.480770+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/opus"
+      },
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/sonnet"
+      }
+    ],
+    "duplicate_count": 2,
+    "title_he": "Model DetailsOpusSonnet",
+    "summary_he": "Model DetailsOpusSonnet",
+    "details_he": ""
+  },
+  {
+    "id": "a1c3d074db792ee2",
+    "title_original": "System CardView",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2026-12-29T12:15:24.480770+00:00",
+    "fetched_at": "2026-12-29T12:15:24.480770+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "System CardView",
+    "summary_he": "System CardView",
+    "details_he": ""
+  },
+  {
+    "id": "d0d76000e77939f5",
+    "title_original": "Abuse With RMMs: The Needle in a Haystack",
+    "url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
+    "description": "Discover how attackers exploit legitimate RMM tools like ScreenConnect and AnyDesk to deploy malware, and how defenders can hunt malicious RMM abuse.The postAbuse With RMMs: The Needle in a Haystackappeared first onUnit 42.",
+    "source_name": "Palo Alto Unit 42",
+    "source_url": "https://unit42.paloaltonetworks.com",
+    "category": "cyber",
+    "published": "2026-12-28T15:00:14+00:00",
+    "fetched_at": "2026-12-29T12:15:32.454173+00:00",
+    "sources": [
+      {
+        "name": "Palo Alto Unit 42",
+        "url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Abuse With RMMs: The Needle in a Haystack",
+    "summary_he": "Discover how attackers exploit legitimate RMM tools like ScreenConnect and AnyDesk to deploy malware, and how defenders can hunt malicious RMM abuse.The postAbuse With RMMs: The Needle in a Haystackappeared first onUnit 42.",
+    "details_he": ""
+  },
+  {
+    "id": "14300b55071fed0b",
+    "title_original": "28th December– Threat Intelligence Report",
+    "url": "https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/",
+    "description": "For the latest discoveries in cyber research for the week of 28th December, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES Cryptocurrency exchange Coinbase confirmed that attackers exploited a platform bug to steal corporate funds. The theft was estimated at $85.6 million across 40 wallets. Coinbase did not confirm that figure but said […]The post28th December– Threat Intelligence Reportappeared first onCheck Point Research.",
+    "source_name": "Check Point Research",
+    "source_url": "https://research.checkpoint.com",
+    "category": "cyber",
+    "published": "2026-12-28T14:50:18+00:00",
+    "fetched_at": "2026-12-29T12:15:34.067659+00:00",
+    "sources": [
+      {
+        "name": "Check Point Research",
+        "url": "https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "28th December– Threat Intelligence Report",
+    "summary_he": "For the latest discoveries in cyber research for the week of 28th December, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES Cryptocurrency exchange Coinbase confirmed that attackers exploited a platform bug to steal corporate funds. The theft was estimated at $85.6 million across 40 wallets. Coinbase did not confirm that figure but said […]The post28th December– Threat Intelligence Reportappeared first onCheck Point Research.",
+    "details_he": ""
+  },
+  {
+    "id": "d843b110ee13aec3",
+    "title_original": "Cloaked Shopping Scam Hides Fake Stores Behind Ordinary-Looking Ads",
+    "url": "https://blog.checkpoint.com/exposure-management/cloaked-shopping-scam-hides-fake-stores-behind-ordinary-looking-ads/",
+    "description": "Shopping ads for discounted furniture are drawing consumers into fake retail stores that conceal their content from other visitors. The same site can present a branded product page to a shopper and an unavailable-store message to an investigator. Check Point Exposure Management researchers uncovered an operation that separates its advertising, impersonating storefronts, and checkout across different infrastructure, making the fraud harder to detect and disrupt. The new report, When the Ad is Too Good to Be True, follows approximately 20 suspicious domains into a broader ecosystem of reusable storefront software, externally hosted scripts, and separate checkout infrastructure. A search for […]The postCloaked Shopping Scam Hides Fake Stores Behind Ordinary-Looking Adsappeared first onCheck Point Blog.",
+    "source_name": "Check Point Blog",
+    "source_url": "https://blog.checkpoint.com",
+    "category": "cyber",
+    "published": "2026-12-28T13:00:45+00:00",
+    "fetched_at": "2026-12-29T12:15:39.127232+00:00",
+    "sources": [
+      {
+        "name": "Check Point Blog",
+        "url": "https://blog.checkpoint.com/exposure-management/cloaked-shopping-scam-hides-fake-stores-behind-ordinary-looking-ads/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Cloaked Shopping Scam Hides Fake Stores Behind Ordinary-Looking Ads",
+    "summary_he": "Shopping ads for discounted furniture are drawing consumers into fake retail stores that conceal their content from other visitors. The same site can present a branded product page to a shopper and an unavailable-store message to an investigator. Check Point Exposure Management researchers uncovered an operation that separates its advertising, impersonating storefronts, and checkout across different infrastructure, making the fraud harder to detect and disrupt. The new report, When the Ad is Too Good to Be True, follows approximately 20 suspicious domains into a broader ecosystem of reusable storefront software, externally hosted scripts, and separate checkout infrastructure. A search for […]The postCloaked Shopping Scam Hides Fake Stores Behind Ordinary-Looking Adsappeared first onCheck Point Blog.",
+    "details_he": ""
+  },
+  {
+    "id": "90568bc23a0138c6",
+    "title_original": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+    "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+    "description": "",
+    "source_name": "Dark Reading",
+    "source_url": "https://www.darkreading.com",
+    "category": "cyber",
+    "published": "2027-02-09T16:00:00+00:00",
+    "fetched_at": "2026-12-29T12:15:27.057176+00:00",
+    "sources": [
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+    "summary_he": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+    "details_he": ""
+  },
+  {
+    "id": "85b180a90d008476",
+    "title_original": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+    "description": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server.\n\nAccording to Pluto Security,",
+    "source_name": "The Hacker News",
+    "source_url": "https://thehackernews.com",
+    "category": "cyber",
+    "published": "2026-12-29T13:20:25+05:30",
+    "fetched_at": "2026-12-29T12:15:26.827015+00:00",
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+    "summary_he": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server.\n\nAccording to Pluto Security,",
+    "details_he": ""
+  }
+]
