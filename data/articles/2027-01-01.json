@@ -1,0 +1,216 @@
+[
+  {
+    "id": "7430ac99272154d4",
+    "title_original": "Read moreTry Claude",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2027-01-01T12:29:41.209324+00:00",
+    "fetched_at": "2027-01-01T12:29:41.209324+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Read moreTry Claude",
+    "summary_he": "Read moreTry Claude",
+    "details_he": ""
+  },
+  {
+    "id": "a9b1e5b38aada0ef",
+    "title_original": "Try Claude",
+    "url": "https://claude.ai/",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2027-01-01T12:29:41.209324+00:00",
+    "fetched_at": "2027-01-01T12:29:41.209324+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://claude.ai/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Try Claude",
+    "summary_he": "Try Claude",
+    "details_he": ""
+  },
+  {
+    "id": "ee3ae6c45d094339",
+    "title_original": "Announcements",
+    "url": "https://www.anthropic.com/news/announcements",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2027-01-01T12:29:41.209324+00:00",
+    "fetched_at": "2027-01-01T12:29:41.209324+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/announcements"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Announcements",
+    "summary_he": "Announcements",
+    "details_he": ""
+  },
+  {
+    "id": "e78e0b432379627a",
+    "title_original": "Model DetailsOpusSonnet",
+    "url": "https://www.anthropic.com/claude/opus",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2027-01-01T12:29:41.209324+00:00",
+    "fetched_at": "2027-01-01T12:29:41.209324+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/opus"
+      },
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/sonnet"
+      }
+    ],
+    "duplicate_count": 2,
+    "title_he": "Model DetailsOpusSonnet",
+    "summary_he": "Model DetailsOpusSonnet",
+    "details_he": ""
+  },
+  {
+    "id": "7a62b99a3a2124be",
+    "title_original": "System CardView",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2027-01-01T12:29:41.209324+00:00",
+    "fetched_at": "2027-01-01T12:29:41.209324+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "System CardView",
+    "summary_he": "System CardView",
+    "details_he": ""
+  },
+  {
+    "id": "6595e1843f438283",
+    "title_original": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+    "description": "AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs.The postChanging the economics of agentic cybersecurity with MAI Cyber 2 Flashappeared first onMicrosoft Security Blog.",
+    "source_name": "Microsoft Security",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/",
+    "category": "cyber",
+    "published": "2026-12-31T20:00:00+00:00",
+    "fetched_at": "2027-01-01T12:29:43.994278+00:00",
+    "sources": [
+      {
+        "name": "Microsoft Security",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+    "summary_he": "AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs.The postChanging the economics of agentic cybersecurity with MAI Cyber 2 Flashappeared first onMicrosoft Security Blog.",
+    "details_he": ""
+  },
+  {
+    "id": "417da785188096f0",
+    "title_original": "NSA Cryptographic Update: Understanding the Cryptographic Risk Surface and Updating Your Security Posture to Combat New Threats",
+    "url": "https://blog.checkpoint.com/security/nsa-cryptographic-update-understanding-the-cryptographic-risk-surface-and-updating-your-security-posture-to-combat-new-threats/",
+    "description": "On December 30, 2026, the National Security Agency (NSA) — joined by ODNI, ONCD, CISA, and NIST — moved from broad warning to concrete action. While the agencies’ initial December 2 announcement highlighted concerning developments in cryptographic research and urged faster post-quantum migration without naming targets, the latest joint statement provides the cyber community with much greater specificity, formally identifying particular cryptographic mechanisms for accelerated replacement, including deprecated Diffie-Hellman groups (such as IKE groups 22, 23, and 24), DSA, elliptic curve pairing-based cryptography, and certain prime field elliptic curves such as P-256 and Ed25519.  Technology leaders (including Google) had already […]The postNSA Cryptographic Update: Understanding the Cryptographic Risk Surface and Updating Your Security Posture to Combat New Threatsappeared first onCheck Point Blog.",
+    "source_name": "Check Point Blog",
+    "source_url": "https://blog.checkpoint.com",
+    "category": "cyber",
+    "published": "2026-12-31T19:33:20+00:00",
+    "fetched_at": "2027-01-01T12:29:52.649024+00:00",
+    "sources": [
+      {
+        "name": "Check Point Blog",
+        "url": "https://blog.checkpoint.com/security/nsa-cryptographic-update-understanding-the-cryptographic-risk-surface-and-updating-your-security-posture-to-combat-new-threats/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "NSA Cryptographic Update: Understanding the Cryptographic Risk Surface and Updating Your Security Posture to Combat New Threats",
+    "summary_he": "On December 30, 2026, the National Security Agency (NSA) — joined by ODNI, ONCD, CISA, and NIST — moved from broad warning to concrete action. While the agencies’ initial December 2 announcement highlighted concerning developments in cryptographic research and urged faster post-quantum migration without naming targets, the latest joint statement provides the cyber community with much greater specificity, formally identifying particular cryptographic mechanisms for accelerated replacement, including deprecated Diffie-Hellman groups (such as IKE groups 22, 23, and 24), DSA, elliptic curve pairing-based cryptography, and certain prime field elliptic curves such as P-256 and Ed25519.  Technology leaders (including Google) had already […]The postNSA Cryptographic Update: Understanding the Cryptographic Risk Surface and Updating Your Security Posture to Combat New Threatsappeared first onCheck Point Blog.",
+    "details_he": ""
+  },
+  {
+    "id": "fa32c8d824272041",
+    "title_original": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+    "url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+    "description": "Learn how to track, decompile, and map EtherHiding blockchain C2 smart contracts across networks to trace operator wallets and live payloads at scale.The postSmart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaignsappeared first onUnit 42.",
+    "source_name": "Palo Alto Unit 42",
+    "source_url": "https://unit42.paloaltonetworks.com",
+    "category": "cyber",
+    "published": "2026-12-31T15:00:31+00:00",
+    "fetched_at": "2027-01-01T12:29:46.658295+00:00",
+    "sources": [
+      {
+        "name": "Palo Alto Unit 42",
+        "url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+    "summary_he": "Learn how to track, decompile, and map EtherHiding blockchain C2 smart contracts across networks to trace operator wallets and live payloads at scale.The postSmart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaignsappeared first onUnit 42.",
+    "details_he": ""
+  },
+  {
+    "id": "72c3e8021490c144",
+    "title_original": "Attackers May Find a Way In Before They Choose a Target",
+    "url": "https://blog.checkpoint.com/exposure-management/how-attackers-choose-their-targets-check-point/",
+    "description": "An organization can become a target before an attacker knows its name. Whether it’s an exposed service appears that in a scan, a stolen credential that opens an account or another way in. The attacker investigates what sits behind that opening and decides whether it is worth pursuing. For security teams, the same opportunity may still be an unassigned finding, a credential awaiting investigation, or a change scheduled for the next maintenance window. That difference in timing is central to The Hacker’s Playbook: How Attackers Choose Their Targets. The Check Point Exposure Management report examines how attackers evaluate organizations, select […]The postAttackers May Find a Way In Before They Choose a Targetappeared first onCheck Point Blog.",
+    "source_name": "Check Point Blog",
+    "source_url": "https://blog.checkpoint.com",
+    "category": "cyber",
+    "published": "2026-12-31T13:00:29+00:00",
+    "fetched_at": "2027-01-01T12:29:52.649024+00:00",
+    "sources": [
+      {
+        "name": "Check Point Blog",
+        "url": "https://blog.checkpoint.com/exposure-management/how-attackers-choose-their-targets-check-point/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Attackers May Find a Way In Before They Choose a Target",
+    "summary_he": "An organization can become a target before an attacker knows its name. Whether it’s an exposed service appears that in a scan, a stolen credential that opens an account or another way in. The attacker investigates what sits behind that opening and decides whether it is worth pursuing. For security teams, the same opportunity may still be an unassigned finding, a credential awaiting investigation, or a change scheduled for the next maintenance window. That difference in timing is central to The Hacker’s Playbook: How Attackers Choose Their Targets. The Check Point Exposure Management report examines how attackers evaluate organizations, select […]The postAttackers May Find a Way In Before They Choose a Targetappeared first onCheck Point Blog.",
+    "details_he": ""
+  },
+  {
+    "id": "033505e3b371feeb",
+    "title_original": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+    "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+    "description": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and",
+    "source_name": "The Hacker News",
+    "source_url": "https://thehackernews.com",
+    "category": "cyber",
+    "published": "2027-01-01T17:00:00+05:30",
+    "fetched_at": "2027-01-01T12:29:42.705240+00:00",
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+    "summary_he": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and",
+    "details_he": ""
+  }
+]
