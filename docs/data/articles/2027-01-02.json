@@ -1,0 +1,216 @@
+[
+  {
+    "id": "980b2f6d138ef03a",
+    "title_original": "Read moreTry Claude",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2027-01-02T11:15:47.244870+00:00",
+    "fetched_at": "2027-01-02T11:15:47.244870+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Read moreTry Claude",
+    "summary_he": "Read moreTry Claude",
+    "details_he": ""
+  },
+  {
+    "id": "dff77aafa17bda4e",
+    "title_original": "Try Claude",
+    "url": "https://claude.ai/",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2027-01-02T11:15:47.244870+00:00",
+    "fetched_at": "2027-01-02T11:15:47.244870+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://claude.ai/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Try Claude",
+    "summary_he": "Try Claude",
+    "details_he": ""
+  },
+  {
+    "id": "8f1fedb3577e446a",
+    "title_original": "Announcements",
+    "url": "https://www.anthropic.com/news/announcements",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2027-01-02T11:15:47.244870+00:00",
+    "fetched_at": "2027-01-02T11:15:47.244870+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/announcements"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Announcements",
+    "summary_he": "Announcements",
+    "details_he": ""
+  },
+  {
+    "id": "e40354cd22475062",
+    "title_original": "Model DetailsOpusSonnet",
+    "url": "https://www.anthropic.com/claude/opus",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2027-01-02T11:15:47.244870+00:00",
+    "fetched_at": "2027-01-02T11:15:47.244870+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/opus"
+      },
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude/sonnet"
+      }
+    ],
+    "duplicate_count": 2,
+    "title_he": "Model DetailsOpusSonnet",
+    "summary_he": "Model DetailsOpusSonnet",
+    "details_he": ""
+  },
+  {
+    "id": "039447e62f62da68",
+    "title_original": "System CardView",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card",
+    "description": "",
+    "source_name": "Anthropic",
+    "source_url": "https://www.anthropic.com",
+    "category": "ai",
+    "published": "2027-01-02T11:15:47.244870+00:00",
+    "fetched_at": "2027-01-02T11:15:47.244870+00:00",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "System CardView",
+    "summary_he": "System CardView",
+    "details_he": ""
+  },
+  {
+    "id": "cb7e5633b7d5cbc1",
+    "title_original": "The Good, the Bad and the Ugly in Cybersecurity - Week 1 (2027)",
+    "url": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-1-9/",
+    "description": "INTERPOL seizes $142M in ill-got assets, attackers exploit a critical SonicWall SMA1000 flaw, and Wyoming declares a state of emergency after cyberattacks.",
+    "source_name": "SentinelOne Labs",
+    "source_url": "https://www.sentinelone.com",
+    "category": "cyber",
+    "published": "2027-01-01T14:00:02+00:00",
+    "fetched_at": "2027-01-02T11:15:52.447908+00:00",
+    "sources": [
+      {
+        "name": "SentinelOne Labs",
+        "url": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-1-9/"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "The Good, the Bad and the Ugly in Cybersecurity - Week 1 (2027)",
+    "summary_he": "INTERPOL seizes $142M in ill-got assets, attackers exploit a critical SonicWall SMA1000 flaw, and Wyoming declares a state of emergency after cyberattacks.",
+    "details_he": ""
+  },
+  {
+    "id": "b0869068dd385733",
+    "title_original": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+    "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+    "description": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI.\n\nThe exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based.\n\nSpecifically, it leverages a working exploit for CVE-2026-132519 that was",
+    "source_name": "The Hacker News",
+    "source_url": "https://thehackernews.com",
+    "category": "cyber",
+    "published": "2027-01-02T07:22:58+05:30",
+    "fetched_at": "2027-01-02T11:15:48.408854+00:00",
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+    "summary_he": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI.\n\nThe exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based.\n\nSpecifically, it leverages a working exploit for CVE-2026-132519 that was",
+    "details_he": ""
+  },
+  {
+    "id": "033505e3b371feeb",
+    "title_original": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+    "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+    "description": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and",
+    "source_name": "The Hacker News",
+    "source_url": "https://thehackernews.com",
+    "category": "cyber",
+    "published": "2027-01-01T17:00:00+05:30",
+    "fetched_at": "2027-01-02T11:15:48.408854+00:00",
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+    "summary_he": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and",
+    "details_he": ""
+  },
+  {
+    "id": "efef0532f7f101be",
+    "title_original": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+    "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "description": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates.\n\nThe cybersecurity company blamed the incident on an internal red team exercise and",
+    "source_name": "The Hacker News",
+    "source_url": "https://thehackernews.com",
+    "category": "cyber",
+    "published": "2027-01-01T16:50:28+05:30",
+    "fetched_at": "2027-01-02T11:15:48.408854+00:00",
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+    "summary_he": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates.\n\nThe cybersecurity company blamed the incident on an internal red team exercise and",
+    "details_he": ""
+  },
+  {
+    "id": "4494b0f3ba5b5fa9",
+    "title_original": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+    "url": "https://isc.sans.edu/diary/rss/33666",
+    "description": "Introduction",
+    "source_name": "SANS ISC",
+    "source_url": "https://isc.sans.edu",
+    "category": "cyber",
+    "published": "2027-01-01T13:20:57+00:00",
+    "fetched_at": "2027-01-02T11:15:49.124055+00:00",
+    "sources": [
+      {
+        "name": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33666"
+      }
+    ],
+    "duplicate_count": 1,
+    "title_he": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+    "summary_he": "Introduction",
+    "details_he": ""
+  }
+]

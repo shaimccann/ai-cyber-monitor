@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T12:29:59.093308+00:00",
+  "timestamp": "2027-01-02T11:16:03.556553+00:00",
   "errors": [
     {
       "title": "Read moreTry Claude",
@@ -32,25 +32,13 @@
       "has_details": false
     },
     {
-      "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+      "title": "The Good, the Bad and the Ugly in Cybersecurity - Week 1 (2027)",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
     },
     {
-      "title": "NSA Cryptographic Update: Understanding the Cryptographic Risk Surface and Updat",
-      "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
-      "summary_preview": "",
-      "has_details": false
-    },
-    {
-      "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaig",
-      "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
-      "summary_preview": "",
-      "has_details": false
-    },
-    {
-      "title": "Attackers May Find a Way In Before They Choose a Target",
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without Us",
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
@@ -60,12 +48,24 @@
       "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
       "summary_preview": "",
       "has_details": false
+    },
+    {
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templ",
+      "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
+      "summary_preview": "",
+      "has_details": false
+    },
+    {
+      "title": "Another site impersonating a legitimate software company to distribute malware, ",
+      "error": "NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
+      "summary_preview": "",
+      "has_details": false
     }
   ],
   "api_test": "FAILED",
   "api_test_detail": "model=llama-3.1-8b-instant, error=NotFoundError: Error code: 404 - The model `llama-3.1-8b-instant` does not exist or you do not have access to it.",
   "success": 0,
   "fallback": 10,
-  "total_scanned": 46,
+  "total_scanned": 24,
   "selected": 10
 }
